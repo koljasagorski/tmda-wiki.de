@@ -1,16 +1,11 @@
 {
-  "updatedAt": "2026-11-24T08:22:38.890Z",
-  "count": 130,
+  "updatedAt": "2026-12-01T06:25:57.839Z",
+  "count": 129,
   "items": [
     {
       "folge": 73,
       "name": "Tamagot-me",
-      "beschreibung": "Pokémon-Go-artige App: Ein Spieler ist 'Jäger', ein anderer 'Tamagotchi'. Der Jäger überweist täglich Verpflegungsbudgets per App; das Tamagotchi lebt auf der Flucht und hinterlässt kleine Hinweise. Je länger das Tamagotchi nicht gefunden wird, desto besser."
-    },
-    {
-      "folge": 73,
-      "name": "Scheinwurst",
-      "beschreibung": "Minimal-massen Lebensmittel für Astronauten: Außen wie eine Wurst geformt, innen Luft/expandierende Substanz. Entfaltet sich im Magen wie ein Tuch und erzeugt vollständiges Sättigungsgefühl trotz minimaler Masse. SpaceX-Kollaboration angedacht."
+      "beschreibung": "App-basiertes Spiel: Ein Spieler (Jäger) adoptiert einen anderen Menschen als lebendiges Tamagotchi. Der Jäger überweist täglich Verpflegungsgeld, das Tamagotchi liefert Standort-Hinweise und ist auf der Flucht. Das Spiel endet, wenn der Jäger das Tamagotchi findet. Nisse vergibt 4 Punkte für diese…"
     },
     {
       "folge": 72,

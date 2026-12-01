@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-11-24T08:22:38.890Z",
-  "count": 327,
+  "updatedAt": "2026-12-01T06:25:57.839Z",
+  "count": 333,
   "items": [
     {
       "begriff": "1-Prozent-Regel",
@@ -16,6 +16,11 @@
       "begriff": "1F1P",
       "bedeutung": "Eine Folge ein Pullover - Verlosungsaktion bei TMDA",
       "folge": 34
+    },
+    {
+      "begriff": "1LIVE Krone",
+      "bedeutung": "Musikpreis des größten deutschen Radiosenders 1LIVE. Kitschkrieg boykottierte 2026 die Verleihung mit dem Argument: Weniger als 10% der täglich gespielten Songs sind deutsch, die Abstimmung diene hauptsächlich zur Daten-Generierung von Fan…",
+      "folge": 75
     },
     {
       "begriff": "1plus",
@@ -36,6 +41,11 @@
       "begriff": "Acoustic Kitty",
       "bedeutung": "CIA-Geheimprojekt der 1960er Jahre: einer lebenden Katze wurden Mikrofone und Antenne implantiert, um sowjetische Diplomaten auszuspionieren. Beim ersten Einsatz wurde die Katze sofort von einem Taxi überfahren.",
       "folge": 66
+    },
+    {
+      "begriff": "Additives Denken",
+      "bedeutung": "Psychologisches Konzept (Christian Weners Lego-Brücken-Beispiel): Menschen tendieren dazu, Probleme durch Hinzufügen zu lösen, obwohl Weglassen oft effizienter wäre.",
+      "folge": 74
     },
     {
       "begriff": "Affenindex",
@@ -103,6 +113,11 @@
       "folge": 60
     },
     {
+      "begriff": "Badewannen-Control",
+      "bedeutung": "Fynns Startup: IoT-Badewanne mit App-Steuerung (Temperatur, Füllstand, Google-Maps-Synchronisation), erweiterbar zur Smart-Toilet mit Gesundheitsmonitoring und Chat-Funktion. Nisse sagt 'zu gut' ohne Punktezahl.",
+      "folge": 75
+    },
+    {
       "begriff": "Bananenhund",
       "bedeutung": "Form des Zero-You-Go-Geraets - 'Jeff Koons fuer Arme'",
       "folge": 37
@@ -141,6 +156,11 @@
       "begriff": "Bonnie und Grock",
       "bedeutung": "Fynns Name für das KI-Mensch-Duo aus dem GTA-Clip: Ein Spieler überfällt virtuelle Supermärkte und nutzt Grock (KI von xAI) als Copilot, der Fluchtrouten erklärt und Tipps gibt — wie Bonnie und Clyde, nur mit KI statt Partnerin.",
       "folge": 57
+    },
+    {
+      "begriff": "Borkenkäfer",
+      "bedeutung": "Rindenbrütender Schädlingskäfer, der seit Jahren den Harz devastiert. Bis 2026 ca. 80% Baumverlust. Fynns Lösung: Laser-Drohnen-Roboter, die per biometrischer Erkennung Borkenkäfer-ähnliche Personen (Brian) warnen.",
+      "folge": 75
     },
     {
       "begriff": "BOW",
@@ -433,14 +453,14 @@
       "folge": 39
     },
     {
-      "begriff": "Fiding",
-      "bedeutung": "Nisse's Begriff für das Tamagot-me-Spiel — impliziert eine fragwürdige Nutzung der App-Mechanik (Analogie zu 'Fieder'-Verhalten).",
-      "folge": 73
-    },
-    {
       "begriff": "Fight or Flight",
       "bedeutung": "Steinzeit-Reaktion, die bei Angststoerung dauerhaft aktiv ist",
       "folge": 39
+    },
+    {
+      "begriff": "Find my Fisch",
+      "bedeutung": "Fynns Startup: Ein GPS-getrackter Wal mit Glasstrohhalm vor dem Maul leitet 80% eines Fischschwarms in einen Sammelsack um. 3/24 Punkte. Nisse lehnt aus ethischen Gründen ab.",
+      "folge": 74
     },
     {
       "begriff": "Findoms Come",
@@ -638,8 +658,8 @@
       "folge": 51
     },
     {
-      "begriff": "Honey Trap",
-      "bedeutung": "Spionagemethode: Attraktiver Agent baut romantische Beziehung zur Zielperson auf, um Informationen zu gewinnen. Im Kontext: angebliche chinesische Spionin und Nvidia-CEO.",
+      "begriff": "Honey Trap (Honigfalle)",
+      "bedeutung": "Nachrichtendienstliche Methode, bei der attraktive Agentinnen oder Agenten Zielpersonen verführen, um Informationen oder Schwächen auszuspähen. Im Kalten Krieg von DDR und UdSSR eingesetzt.",
       "folge": 73
     },
     {
@@ -801,6 +821,16 @@
       "begriff": "Knochenödem",
       "bedeutung": "Flüssigkeitsansammlung (Schwellung) im Knochen selbst. Kein chirurgischer Eingriff möglich — heilt von selbst, erfordert aber mehrwöchige Pause (hier: 3 Monate für Joris).",
       "folge": 66
+    },
+    {
+      "begriff": "Knock Knees (X-Beine)",
+      "bedeutung": "Beinfehlstellung, bei der die Knie nach innen zeigen. Früher durch Mangelernährung entstanden — heute auch durch ausschließlichen Cola-Konsum möglich (Fall: Northwest West).",
+      "folge": 74
+    },
+    {
+      "begriff": "Knock-Knees",
+      "bedeutung": "X-Beine (Genu valgum): Beinfehlstellung aus Folge 74 — wird hier referenziert im Kontext Fynns Folge-Intro.",
+      "folge": 75
     },
     {
       "begriff": "Koksrambo-Messe",
@@ -966,11 +996,6 @@
       "begriff": "Monoblockstuhl",
       "bedeutung": "Der ikonische weiße Plastik-Stuhl, der überall auf der Welt anzutreffen ist — von Klöstern bis Bahnhöfen. Meistverkauftes Möbelstück der Welt ohne eingetragenes Patent. Fynn hat ihn zweimal gemalt.",
       "folge": 71
-    },
-    {
-      "begriff": "Mrs. 3 / RF",
-      "bedeutung": "Wiederkehrendes Segment: drei historische oder wissenschaftliche Fun-Facts/Gerüchte am Stück ('Drei Fakten').",
-      "folge": 73
     },
     {
       "begriff": "Mufuti",
@@ -1203,6 +1228,16 @@
       "folge": 63
     },
     {
+      "begriff": "Retreat",
+      "bedeutung": "Mehrtägiges Rückzugs-Event für unternehmerische Selbstreflexion und Meditation. Fynns erstes Retreat mit Boris (Mönch), Friedjof (TCM) und Christian Wener (SAP), ca. 15 Teilnehmer.",
+      "folge": 74
+    },
+    {
+      "begriff": "RF (Random Fakten)",
+      "bedeutung": "Wiederkehrendes Format bei TMDA: überraschende, oft absurde Fakten aus Wissenschaft, Geschichte und Popkultur.",
+      "folge": 73
+    },
+    {
       "begriff": "RFs",
       "bedeutung": "Random anonymous Facts von Nisse",
       "folge": 38
@@ -1226,11 +1261,6 @@
       "begriff": "Roboter-Olympiade",
       "bedeutung": "Kliemannsland-Konzept aus Folge 64: Echte Showcaseroboter treten gegeneinander und mit Menschen an. Inspiriert von chinesischen Robot Games. Ziel: Angst vor Robotern abbauen, Vergnügungspark-Attraktion. Titelgebend: 'Bazooka-Roboter pierce…",
       "folge": 64
-    },
-    {
-      "begriff": "Romeo-Agenten",
-      "bedeutung": "Im Kalten Krieg von UdSSR und DDR in den Westen entsandte Agenten, die romantische Beziehungen nutzten, um Informationen zu sammeln.",
-      "folge": 73
     },
     {
       "begriff": "Rotten.com / World Star Hip Hop",
@@ -1259,7 +1289,7 @@
     },
     {
       "begriff": "Scheinwurst",
-      "bedeutung": "Fynns Idee für Astronautennahrung: Wurst-förmige Hülle, die kaum Masse hat, sich aber im Magen entfaltet und Sättigungsgefühl erzeugt.",
+      "bedeutung": "Fynns Startup-Name: eine leere Wursthülle, die durch ihre Form den Sättigungs-Reflex des Körpers auslöst, ohne Kalorien oder Masse zu liefern.",
       "folge": 73
     },
     {
@@ -1414,7 +1444,7 @@
     },
     {
       "begriff": "Tamagot-me",
-      "bedeutung": "Fynns Spielkonzept: Ein Mensch agiert als lebendes Tamagotchi, ein anderer als Jäger. Der Jäger bezahlt Verpflegung per App, das Tamagotchi flieht und gibt Hinweise.",
+      "bedeutung": "Warm-up-Startup-Idee: ein App-Spiel, bei dem ein Mensch als lebendiges Tamagotchi agiert. Jäger zahlt Verpflegung, Tamagotchi liefert Standort-Hinweise und flieht. 4 Punkte.",
       "folge": 73
     },
     {

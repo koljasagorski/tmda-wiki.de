@@ -1,15 +1,33 @@
 {
-  "updatedAt": "2026-11-24T08:22:38.890Z",
-  "count": 68,
+  "updatedAt": "2026-12-01T06:25:57.839Z",
+  "count": 70,
   "items": [
+    {
+      "folge": 75,
+      "datum": "2026-12-01",
+      "idee": "Badewannen-Control — Smart-Badewanne & Toilet als IoT-Wellness-Hub",
+      "beschreibung": "Ein WLAN-Empfänger mit Kugelhahn, Druckventil und automatisiertem Stöpsel-Mechanismus (Schnecke) verwandelt die Badewanne in ein IoT-Gerät. Per App kann man Temperatur (z.B. 45°), Füllstand (auch für zwei Personen via Archimedes-Prinzip) und Einlaufzeitpunkt steuern, synchronisiert mit Google Maps (Stau-Nachkalibrierung). Die Erweiterung zur Smart-Toilet umfasst: Gewichtserkennung/Partnererkennun…",
+      "punkte": null,
+      "max_punkte": 24,
+      "begruendung": "Badewanne und Toilette sind private Safe-Spaces, in denen Menschen viel Zeit verbringen. Die perfekte Wasser-Temperatur zu treffen ist frustrierend, das Einlassen dauert zu lang. Synchronisation mit dem Alltag (Google Maps, Wetter, Partner…"
+    },
+    {
+      "folge": 74,
+      "datum": "2026-11-24",
+      "idee": "Find my Fisch — GPS-gesteuerter Wal als Fischumleiter",
+      "beschreibung": "Ein Wal (Timmy, auch bekannt als Lehmann) wird per gehackter GPS-Daten geortet. Vor sein Maul wird ein großer Glasstrohhalm montiert (wie eine Spange befestigt). Der Wal fischt wie gewohnt, aber 80% des Schwarms werden durch den Trichter in einen unsichtbaren Sack hinter seinen Augen umgeleitet. Der Sack wird nachts von einem Expeditionsschiff abgeholt. Per Fernsteuerung (Bahntechnik-ähnliches Ve…",
+      "punkte": 3,
+      "max_punkte": 24,
+      "begruendung": "Fischerträge sinken weltweit durch übermäßige Befischung, Fische werden kleiner. Der Wal weiß instinktiv, wo die Fische sind — man muss nur mitschöpfen wie bei den Honigbienen: ein Teil für den Wal, der Rest für den Menschen. Die Methode i…"
+    },
     {
       "folge": 73,
       "datum": "2026-11-17",
-      "idee": "Tamagot-me → Scheinwurst – Lebend-Tamagotchi-App und Astronautennahrung",
-      "beschreibung": "Fynn pitcht 'Tamagot-me': eine App à la Pokémon Go, bei der sich Spieler als Jäger oder lebendes Tamagotchi anmelden. Der Jäger überweist dem Tamagotchi täglich drei Mahlzeiten-Pauschal-Budgets per App; das Tamagotchi versteckt sich und gibt täglich kleine Standorthinweise (z.B. Kreditkarten-Abbuchungsort). Ziel: Deutschland durchqueren, ohne gefunden zu werden. Aus einer Randnotiz über 6.000 Bee…",
+      "idee": "Die Scheinwurst — Astronautennahrung der Zukunft",
+      "beschreibung": "Eine Wursthülle, die zwar wie eine echte Wurst aussieht und riecht, innen aber leer ist (Scheinwurst). Das Volumen der Hülle täuscht den Magen-Sättigungs-Reflex: Der Körper denkt, er ist satt. Bei minimaler Masse (ideal für Raumfahrt) maximale Sättigungswirkung. SpaceX und Elon Musk als potenzielle Investoren-Ziel. Vermarktung über Metzgerei-Ästhetik kombiniert mit Raumfahrtbranding.",
       "punkte": 8,
       "max_punkte": 24,
-      "begruendung": "Tamagot-me: Idee ist witzig, aber auf 'ganz vielen Ebenen problematisch' — erzeugt mit der Aura eines Kinderspiels eine Plattform für Fiding. Erste Bewertung 4 Punkte, durch Preissenkung von 200.000 auf 6.000 Euro ironisch auf 8 verdoppelt…"
+      "begruendung": "Für Astronautennahrung ist minimale Masse bei maximaler Sättigungswirkung entscheidend. Eine leere Hülle, die den Körper durch Form und Struktur täuscht, löst dieses Problem elegant. Zugleich könnte die Scheinwurst als Diätprodukt vermarkt…"
     },
     {
       "folge": 72,

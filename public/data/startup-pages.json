@@ -2,6 +2,22 @@
   "note": "Mapping zwischen Startup-Ideen und ihren eigenen One-Pager-Seiten. Frontend matcht via 'folge' UND 'ideeMatch' (Substring im idee-Feld).",
   "items": [
     {
+      "folge": 75,
+      "ideeMatch": "Badewannen-Control",
+      "slug": "badewannen-control",
+      "domain": null,
+      "tagline": "IoT-Badewanne mit Google-Maps-Sync, Temperatursteuerung und Smart-Toilet-Erweiterung — dein Bad wartet perfekt temperiert, wenn du aus dem Stau nach Hause kommst.",
+      "punkte": null
+    },
+    {
+      "folge": 74,
+      "ideeMatch": "Find my Fisch",
+      "slug": "find-my-fisch",
+      "domain": null,
+      "tagline": "GPS-Tracking + Glasstrohhalm: Timmy der Wal leitet 80% jedes Fischschwarms in einen Sack um — Nordsee-Fischerei, mal von einer anderen Seite.",
+      "punkte": 3
+    },
+    {
       "folge": 73,
       "ideeMatch": "Scheinwurst",
       "slug": "scheinwurst",

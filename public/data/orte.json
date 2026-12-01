@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-24T08:22:38.890Z",
+  "updatedAt": "2026-12-01T06:25:57.839Z",
   "count": 430,
   "items": [
     {
@@ -223,6 +223,13 @@
       "folgen": [
         48,
         49
+      ]
+    },
+    {
+      "ort": "Klimaland (Live-Tour TMD Apokalypse, 16./17. Dezember)",
+      "folgen": [
+        73,
+        74
       ]
     },
     {
@@ -2632,39 +2639,33 @@
       ]
     },
     {
-      "ort": "Berlin (Demo 25.11., Prenzlauer Berg, Fabian Römer Podcast)",
+      "ort": "Berlin (Prenzlauer Berg, Weißensee, Fynns Rückkehr)",
       "folgen": [
         73
       ]
     },
     {
-      "ort": "Hamburg (Bundesland-Referenz für Tamagot-me)",
+      "ort": "Berliner Funkhaus (Liver-Konzert, Aufnahmeort der Folge)",
       "folgen": [
-        73
+        74
       ]
     },
     {
-      "ort": "Klimaland Hamburg (Live-Programm 16./17. Dezember)",
+      "ort": "Berliner Funkhaus (Aufnahmeort der Folge, Liver-Konzert-Referenz aus Folge 74)",
       "folgen": [
-        73
+        75
       ]
     },
     {
-      "ort": "Dubai (Fiona Erdmann)",
+      "ort": "Zeven (VW-Treffen, 1100-Dezibel-Bass erzeugt theoretisches schwarzes Loch)",
       "folgen": [
-        73
+        75
       ]
     },
     {
-      "ort": "Saturn und Jupiter (Diamantenregen)",
+      "ort": "Harz (Ferienwohnung Fynns, 80% Baumverlust durch Borkenkäfer)",
       "folgen": [
-        73
-      ]
-    },
-    {
-      "ort": "Apollo-13-Raumschiff (Referenz Jack Blacks Mutter)",
-      "folgen": [
-        73
+        75
       ]
     }
   ]
