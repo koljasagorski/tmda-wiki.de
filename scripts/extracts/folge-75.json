@@ -1,0 +1,89 @@
+{
+  "folge": 75,
+  "titel": "Panikattacke auf dem VW-Treff im Harz",
+  "laufzeit": "1:08:38",
+  "datum": "2026-12-01",
+  "themen": [
+    "Fakt der Woche: 8 Milliarden Menschen passen ohne Atom-Leerraum in einen Zuckerwürfel",
+    "Nisse Cousins haben Binance im Auftrag von Nordkorea gehackt (1,3 Mrd. Dollar)",
+    "Aliens-Diskussion: Bewusstsein als Batterie, KI als Fremdsteuerung",
+    "Fynn nimmt Elvanse — bekommt Augendruck — Glaukom-Angst — nur -1 Dioptrien, braucht Brille",
+    "Sprachdebatte: 'Kurzsichtig' vs. 'weitsichtig' — was sagt man beim Arzt?",
+    "Adidas-Sponsor (Got2b Haarspray): Live-Einreibung im Studio",
+    "1LIVE / Kitschkrieg-Kontroverse: unter 10% deutsche Musik, Daten-Harvesting bei Krone-Abstimmung",
+    "Nisse schildert eigene 1LIVE-Geschichte: Song wurde aus Prinzip nicht gespielt",
+    "Badewannen-Control-Startup (IoT-Badewanne mit App, Google Maps, Temperatur-Steuerung) — erweiterbar zu Smart-Toilet mit Gesundheitsmonitoring, Chat-Funktion, Workout-Videos",
+    "KI-Beziehungen: Frauen mit Panikattacken wegen ausgefallener KI-Partner, Heiratsantrag an KI vor echte Freundin",
+    "VW-Treffen Zeven: 1100 Dezibel erzeugen theoretisch schwarzes Loch größer als das Universum",
+    "Harz Borkenkäfer: 80% aller Bäume seit 2026 verschwunden",
+    "Laser-Drohnen-Roboter gegen Borkenkäfer (quer-finanziert durch Privatpersonen mit Ferienwohnung)",
+    "RF (Random Fakten): Tarrare im 18. Jahrhundert aß Katzen, Äpfelkörbe, verschluckte Militärdokumente",
+    "Brian von Elements beim Seven vs. Wild als Borkenkäfer identifiziert",
+    "Brokkoli hat 50.000 Gene, der Mensch nur 20.000",
+    "Adler-Neudesign-Wettbewerb: Sandra gewinnt mit Adler aus deutschen Brotsorten",
+    "Hoodie-Verlosung, drei neue Feinde dieser Folge"
+  ],
+  "kurzbeschreibung": "Fynn und Nisse starten mit dem Zuckerwürfel-Fakt (8 Milliarden Menschen ohne Atom-Leerraum). Nisse enthüllt, dass seine hochbegabten Cousins Binance für Nordkorea gehackt haben. Nach einem Exkurs über Aliens, Augendruck (Fynn braucht Brille) und der Kurz-/Weitsichtigkeits-Sprachdebatte folgt die Fynns Startup-Idee: Badewannen-Control — eine WLAN-gesteuerte Badewanne (Temperatur, Timing, Google Maps), die sich zur Smart-Toilet mit Gesundheitsmonitoring, Beziehungsratgeber-Chat und Workout-Videos erweitert. Nisse sagt 'zu gut' ohne konkreten Punktestand. Weitere Themen: 1LIVE/Kitschkrieg-Boykott, KI-Beziehungs-Panikattacken, VW-Treffen Zeven (1100 dB = theoretisches schwarzes Loch), Harz-Borkenkäfer (80% Baumverlust), Laser-Drohnen-Roboter und Tarrare als Random Fakt.",
+  "startup_idee": {
+    "idee": "Badewannen-Control — Smart-Badewanne & Toilet als IoT-Wellness-Hub",
+    "beschreibung": "Ein WLAN-Empfänger mit Kugelhahn, Druckventil und automatisiertem Stöpsel-Mechanismus (Schnecke) verwandelt die Badewanne in ein IoT-Gerät. Per App kann man Temperatur (z.B. 45°), Füllstand (auch für zwei Personen via Archimedes-Prinzip) und Einlaufzeitpunkt steuern, synchronisiert mit Google Maps (Stau-Nachkalibrierung). Die Erweiterung zur Smart-Toilet umfasst: Gewichtserkennung/Partnererkennung, Workout-Videos (Dips, Squats), Gesundheitsmonitoring, einen Chat-Kanal zum Partner sowie automatisch gereichte Dips bei Untergewicht. Nisse sagt 'zu gut' — kein konkreter Punktestand.",
+    "begruendung": "Badewanne und Toilette sind private Safe-Spaces, in denen Menschen viel Zeit verbringen. Die perfekte Wasser-Temperatur zu treffen ist frustrierend, das Einlassen dauert zu lang. Synchronisation mit dem Alltag (Google Maps, Wetter, Partnergewicht) macht Wellness effizienter und persönlicher. Die Toilette als unterschwelliger Wellness-Coach und Beziehungsassistent adressiert ein universelles menschliches Bedürfnis.",
+    "punkte": null,
+    "max_punkte": 24
+  },
+  "kalles_corner": null,
+  "geruecht_der_woche": null,
+  "erfindungen": [],
+  "zitate": [
+    {
+      "text": "nehmen wir das Klo. Wie viele Punkte ich? zu gut.",
+      "kontext": "Nisse bewertet Badewannen-Control (kein konkreter Punktestand), ca. Minute 46"
+    },
+    {
+      "text": "meine Cousins gerade für Nordkorea gehackt. haben die Binance, die gehackt und 1,3 Dollar geklaut.",
+      "kontext": "Nisse über seine hochbegabten Cousins, ca. Minute 1"
+    },
+    {
+      "text": "wenn du mit Stau und ich muss nachjustiert werden. Die Badewanne könnte sagen: Ist dein Weg noch aktuell?",
+      "kontext": "Fynn beschreibt Google-Maps-Integration der Badewannen-Control, ca. Minute 38"
+    }
+  ],
+  "fun_facts": [
+    "Wenn man den Leerraum zwischen Atomen weglässt, würden alle 8 Milliarden Menschen in einen Zuckerwürfel passen.",
+    "1100 Dezibel würden ein schwarzes Loch erzeugen, das größer wäre als unser gesamtes Universum.",
+    "Tarrare (18. Jahrhundert) litt an unstillbarem Hunger: Er aß Katzen, ganze Körbe Äpfel, und wurde vom Militär als Kurier eingesetzt, weil er geheime Dokumente verschlucken konnte.",
+    "Im Harz sind bis 2026 ca. 80% aller Bäume durch den Borkenkäfer verschwunden — Videovergleiche alter und neuer Motorrad-Streckenfahrten zeigen die Devastierung.",
+    "Brokkoli hat 50.000 Gene — der Mensch nur 20.000."
+  ],
+  "gaeste_erwaehnte": [
+    "Kitschkrieg (Produzentengespann, 1LIVE-Boykott wegen unter 10% deutscher Musik und Daten-Harvesting)",
+    "Danger Dan (Musiker, erwähnt im Kontext Augen-Flecken/Glaukom)",
+    "Joko Winterscheid (Omnipräsenz als Werbepartner, z.B. für Lego)",
+    "Sandra (Gewinnerin Adler-Redesign-Wettbewerb: Adler aus deutschen Brotsorten)",
+    "Brian (Elements-Show auf Jo:yn, als Borkenkäfer identifiziert)",
+    "Tarrare (historische Figur, 18. Jahrhundert, aß alles)"
+  ],
+  "orte": [
+    "Berliner Funkhaus (Aufnahmeort der Folge, Liver-Konzert-Referenz aus Folge 74)",
+    "Zeven (VW-Treffen, 1100-Dezibel-Bass erzeugt theoretisches schwarzes Loch)",
+    "Harz (Ferienwohnung Fynns, 80% Baumverlust durch Borkenkäfer)"
+  ],
+  "glossar": [
+    {
+      "begriff": "Badewannen-Control",
+      "bedeutung": "Fynns Startup: IoT-Badewanne mit App-Steuerung (Temperatur, Füllstand, Google-Maps-Synchronisation), erweiterbar zur Smart-Toilet mit Gesundheitsmonitoring und Chat-Funktion. Nisse sagt 'zu gut' ohne Punktezahl."
+    },
+    {
+      "begriff": "1LIVE Krone",
+      "bedeutung": "Musikpreis des größten deutschen Radiosenders 1LIVE. Kitschkrieg boykottierte 2026 die Verleihung mit dem Argument: Weniger als 10% der täglich gespielten Songs sind deutsch, die Abstimmung diene hauptsächlich zur Daten-Generierung von Fans/Followern."
+    },
+    {
+      "begriff": "Knock-Knees",
+      "bedeutung": "X-Beine (Genu valgum): Beinfehlstellung aus Folge 74 — wird hier referenziert im Kontext Fynns Folge-Intro."
+    },
+    {
+      "begriff": "Borkenkäfer",
+      "bedeutung": "Rindenbrütender Schädlingskäfer, der seit Jahren den Harz devastiert. Bis 2026 ca. 80% Baumverlust. Fynns Lösung: Laser-Drohnen-Roboter, die per biometrischer Erkennung Borkenkäfer-ähnliche Personen (Brian) warnen."
+    }
+  ]
+}

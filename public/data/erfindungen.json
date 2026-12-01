@@ -1,7 +1,12 @@
 {
-  "updatedAt": "2026-11-17T06:21:53.108Z",
-  "count": 128,
+  "updatedAt": "2026-12-01T06:25:57.839Z",
+  "count": 129,
   "items": [
+    {
+      "folge": 73,
+      "name": "Tamagot-me",
+      "beschreibung": "App-basiertes Spiel: Ein Spieler (Jäger) adoptiert einen anderen Menschen als lebendiges Tamagotchi. Der Jäger überweist täglich Verpflegungsgeld, das Tamagotchi liefert Standort-Hinweise und ist auf der Flucht. Das Spiel endet, wenn der Jäger das Tamagotchi findet. Nisse vergibt 4 Punkte für diese…"
+    },
     {
       "folge": 72,
       "name": "Bremer Drainage der Sieben Faulen",

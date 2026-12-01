@@ -1,0 +1,97 @@
+{
+  "folge": 73,
+  "titel": "Die Scheinwurst: Astronautennahrung der Zukunft",
+  "laufzeit": "1:11:03",
+  "datum": "2026-11-17",
+  "themen": [
+    "Fakt der Woche: Jack Blacks Mutter arbeitete bei der NASA (Apollo-13-Verbindung)",
+    "Brokkoli hat 50.000 Gene, der Mensch nur 20.000",
+    "Skoda-Rückruf: Fynns Modell eingezogen, Werkstatt-Wartezeit mehrere Monate",
+    "Fiona Erdmann-Exkurs (Influencerin, Dubai, Germany's Next-Auftritt)",
+    "Live-Tour TMD Apokalypse: 16./17. Dezember im Klimaland, klimastand.de",
+    "Startup-Warm-up: Tamagot-me — Human-Tamagotchi-App, Jäger zahlt Verpflegung, Tamagotchi lebt auf der Flucht (4 Punkte)",
+    "Startup der Woche: Die Scheinwurst — Astronautennahrung der Zukunft (8/24)",
+    "Random Fakten (RF): Papst Gregor IX. erklärte Schwarze Katzen zum Werkzeug Satans; Römer nutzten Urin als Mundspülung; Diamantenregen auf bestimmten Planeten durch Extremdruck",
+    "Nvidia-CEO Jensen Huang Honeytrap-Skandal: Chinesische Spionin vernichtet kurzfristig 1,4 Trillion Dollar Marktwert",
+    "Schulden-Tipp: Solange chinesische Spione unterwegs sind, Schulden machen",
+    "Fynn kehrt nach Berlin zurück (Tourist-Mentalität, Steuern, Prenzlauer Berg vs. Weißensee)",
+    "Fabian Römer alias FR: 2-stündiges exklusives Interview-Gespräch mit Meditation-Intro",
+    "Adidas Handball Schuh: Kritik am neuen Fußbett (zu glatt, Beton-ähnlich) — Forderung: Fußbett rein oder Partnerschaft ist vorbei",
+    "Promiboxen-Fantasie: Fynn vs. Sabrina Sétlur, Maximilian Münde, Kevin James mit Segway-Lanze",
+    "Serie-Empfehlung: Mobland (Tom Hardy, Pierce Brosnan, Helen Mirren — Guy Ritchie)",
+    "Show-Empfehlung: Elements (Jo:yn — Brian, Joey Kelly, Rick Zabel)",
+    "Seven vs. Wild Diskussion: Rick Zabel, Survival Mattin, Mike Singer",
+    "Hörspiel Klimansland-Ankündigung: Fynn sucht Sprecherstimmen (Jara, Fraida)"
+  ],
+  "kurzbeschreibung": "Fynn und Nisse starten mit einem Fakt über Jack Blacks NASA-Mutter und Brokkolis Genüberlegenheit. Fynn berichtet von seinem Skoda-Rückruf (Reparatur in Monaten). Nach der Live-Tour-Ankündigung (TMD Apokalypse, 16./17. Dezember, Klimaland) pitcht Fynn zunächst die Tamagot-me-App (4 Punkte), dann seine Hauptidee: Die Scheinwurst — eine leere Wursthülle, die den Körper sättigt ohne Masse. Nisse gibt 8/24. Weitere Themen: Nvidia-CEO Honeytrap-Skandal, Fynns Berlin-Rückkehr, ein exklusives Gespräch mit Fabian Römer (Rapper FA), Kritik an Adidas (schlechtes Fußbett), Promiboxen-Fantasie mit Segway-Lanze, Serien- und Filmtipps.",
+  "startup_idee": {
+    "idee": "Die Scheinwurst — Astronautennahrung der Zukunft",
+    "beschreibung": "Eine Wursthülle, die zwar wie eine echte Wurst aussieht und riecht, innen aber leer ist (Scheinwurst). Das Volumen der Hülle täuscht den Magen-Sättigungs-Reflex: Der Körper denkt, er ist satt. Bei minimaler Masse (ideal für Raumfahrt) maximale Sättigungswirkung. SpaceX und Elon Musk als potenzielle Investoren-Ziel. Vermarktung über Metzgerei-Ästhetik kombiniert mit Raumfahrtbranding.",
+    "begruendung": "Für Astronautennahrung ist minimale Masse bei maximaler Sättigungswirkung entscheidend. Eine leere Hülle, die den Körper durch Form und Struktur täuscht, löst dieses Problem elegant. Zugleich könnte die Scheinwurst als Diätprodukt vermarktet werden.",
+    "punkte": 8,
+    "max_punkte": 24
+  },
+  "kalles_corner": null,
+  "geruecht_der_woche": null,
+  "erfindungen": [
+    {
+      "name": "Tamagot-me",
+      "beschreibung": "App-basiertes Spiel: Ein Spieler (Jäger) adoptiert einen anderen Menschen als lebendiges Tamagotchi. Der Jäger überweist täglich Verpflegungsgeld, das Tamagotchi liefert Standort-Hinweise und ist auf der Flucht. Das Spiel endet, wenn der Jäger das Tamagotchi findet. Nisse vergibt 4 Punkte für diese Warm-up-Idee."
+    }
+  ],
+  "zitate": [
+    {
+      "text": "Die Hülle sozusagen wirkt Wurst, ist eine Scheinwurst. Drin ist aber nichts. Und der Körper denkt: ah, satt, komplett satt.",
+      "kontext": "Fynn beschreibt das Scheinwurst-Konzept, ca. Minute 16"
+    },
+    {
+      "text": "Illegal und genial liegen im Deutschen sprachlich so nah beieinander.",
+      "kontext": "Nisse über Tamagot-me als unfreiwillig perverse App, ca. Minute 17"
+    },
+    {
+      "text": "Ich bin mein eigener Herr. Allen.",
+      "kontext": "Fynn über seine Autonomie trotz Adidas-Partnerschaft, ca. Minute 56"
+    }
+  ],
+  "fun_facts": [
+    "Brokkoli hat 50.000 Gene — der Mensch nur 20.000. Hätte Brokkoli eine Waffe, würde er überlegen.",
+    "Papst Gregor IX. erklärte im 13. Jahrhundert Schwarze Katzen zum Werkzeug Satans — und löste damit indirekt die Pest aus.",
+    "Römer nutzten Urin als Mundspülung: Der enthaltene Harnstoff bleichte die Zähne.",
+    "Auf bestimmten Planeten regnet es Diamanten, weil Extremdruck den Kohlenstoff in der Atmosphäre kristallisieren lässt.",
+    "Nvidia CEO Jensen Huang soll in eine chinesische Honey-Trap geraten sein: Die Spionin vernichtete kurzzeitig 1,4 Trillion Dollar Marktwert — mehr als das Nettovermögen von Elon Musk."
+  ],
+  "gaeste_erwaehnte": [
+    "Fiona Erdmann (Influencerin, Germany's Next Top Model Teilnehmerin, Dubai)",
+    "Jensen Huang (Nvidia CEO, Honeytrap-Skandal)",
+    "Fabian Römer alias FR (Rapper, 2h-Exklusivgespräch mit Fynn)",
+    "Sabrina Sétlur (Rapperin, Promiboxen-Kandidatin in Fynns Fantasie)",
+    "Kevin James (Schauspieler Kaufhaus Cop, Segway-Lanzen-Duell in Fynns Fantasie)",
+    "Luna Schweiger (Schauspielerin, Tochter von Til Schweiger)",
+    "Tom Hardy / Pierce Brosnan / Helen Mirren (Serie Mobland)",
+    "Brian (Show Elements auf Jo:yn)",
+    "Rick Zabel (Radrennfahrer, Seven vs. Wild Teilnehmer)",
+    "Mike Singer (Sänger, Seven vs. Wild Kurzeinsatz)"
+  ],
+  "orte": [
+    "Berlin (Prenzlauer Berg, Weißensee, Fynns Rückkehr)",
+    "Klimaland (Live-Tour TMD Apokalypse, 16./17. Dezember)"
+  ],
+  "glossar": [
+    {
+      "begriff": "Scheinwurst",
+      "bedeutung": "Fynns Startup-Name: eine leere Wursthülle, die durch ihre Form den Sättigungs-Reflex des Körpers auslöst, ohne Kalorien oder Masse zu liefern."
+    },
+    {
+      "begriff": "Tamagot-me",
+      "bedeutung": "Warm-up-Startup-Idee: ein App-Spiel, bei dem ein Mensch als lebendiges Tamagotchi agiert. Jäger zahlt Verpflegung, Tamagotchi liefert Standort-Hinweise und flieht. 4 Punkte."
+    },
+    {
+      "begriff": "Honey Trap (Honigfalle)",
+      "bedeutung": "Nachrichtendienstliche Methode, bei der attraktive Agentinnen oder Agenten Zielpersonen verführen, um Informationen oder Schwächen auszuspähen. Im Kalten Krieg von DDR und UdSSR eingesetzt."
+    },
+    {
+      "begriff": "RF (Random Fakten)",
+      "bedeutung": "Wiederkehrendes Format bei TMDA: überraschende, oft absurde Fakten aus Wissenschaft, Geschichte und Popkultur."
+    }
+  ]
+}
