@@ -19,11 +19,23 @@ Jede Startup-Idee der Woche aus dem TMDA Podcast bekommt eine eigene **One-Pager
 4. **SEO**: title 50-65 Zeichen, description 140-160, OG-Image
 5. **Linken**: `/startup-ideen` Übersicht erkennt slug-Match automatisch → Link erscheint
 
-## Status — 70/70 LIVE ✅ (Folge 66: kein Startup)
+## Status — 73/73 LIVE ✅ (Folge 66: kein Startup)
 
 **Jede** Startup-Idee aus den Folgen 1-70 hat jetzt eine eigene Page — auch die Spaß-/Low-Score- und ungewerteten Ideen. Jede mit komplett individuellem Design-Stil (kein Stil doppelt). Alle Pages haben oben links einen einheitlichen „← Wiki"-Zurück-Button (injiziert via `scripts/inject-back-button.js`, idempotent).
 
 **Folge 66** („Was macht Xaviers Bentley auf dem Schuldach?!", 2026-09-29, 0:39:10): kein Startup in dieser Folge. Erste Video-Podcast-Folge, thematisch Cancel Culture / Schulgeschichten / Xavier Naidoo. Extrakt und Transkript vorhanden, keine Startup-Page nötig.
+
+### ungewertet (neue Folgen)
+
+- [x] **Badewannen-Control** · Folge 75 · ungewertet (Nisse: „zu gut") · Japanese Sentō/Ofuro × Smart-Home App UI (Zen Kaku Gothic New + DM Mono, Steam #f7f2ec / Hinoki-Braun #4a3728 / Onsen-Teal #2a7a7a / Torii-Rot #c05030, App-Bar-Mockup in Dark-Mode, iOS-Phone-SVG mit Temperatur-Control, zweifarbiges Light/Dark-Split-Layout)
+
+### 3/24 (neue Folgen)
+
+- [x] **Find my Fisch** · Folge 74 · 3/24 · Tiefseekarte × Expeditions-Logbuch × Sonar-Display (Playfair Display + Courier Prime, Deep-Sea-Navy #060e1c / Biolumineszenz-Grün #00e8b0 / Parchment-Map #c8a96e, Sonar-SVG mit GPS-Wal Timmy + Glasstrohhalm, Schiffslog-Ästhetik)
+
+### 8/24 (neue Folgen)
+
+- [x] **Scheinwurst** · Folge 73 · 8/24 · Future-Food Industriedesign / Ernährungswissenschaftliche Studie (IBM Plex Sans + IBM Plex Mono, Off-white #F2F1EE / Deep Space Blue #0B0F2A / Accent Orange #E55B2B / Metal Blue #8A9BB5, SVG Produktquerschnitt-Diagramm mit Magenexpansions-Visualisierung, klinische Spezifikationsraster-Ästhetik, Charge-Nummer TopBar, Dot-Status-Indikator)
 
 ### 18/24 (neue Folgen)
 
