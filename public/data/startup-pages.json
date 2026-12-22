@@ -2,6 +2,30 @@
   "note": "Mapping zwischen Startup-Ideen und ihren eigenen One-Pager-Seiten. Frontend matcht via 'folge' UND 'ideeMatch' (Substring im idee-Feld).",
   "items": [
     {
+      "folge": 78,
+      "ideeMatch": "Mentolsperre",
+      "slug": "mentolsperre",
+      "domain": null,
+      "tagline": "Zunge rein, Gummilippe zu, Orakel an: Die Mentolsperre verriegelt deinen Mund über Nacht, damit du morgens ohne Zähneputzen frisch küssen kannst.",
+      "punkte": 3
+    },
+    {
+      "folge": 77,
+      "ideeMatch": "Schloss & Schaft",
+      "slug": "schloss-und-schaft",
+      "domain": null,
+      "tagline": "Wappen statt Selfie, Stammbaum statt Bio, Hektar statt Hobbys – die Dating-App, in der der Adel unter sich bleibt.",
+      "punkte": 9
+    },
+    {
+      "folge": 76,
+      "ideeMatch": "Gutlasch-Kanone",
+      "slug": "gutlasch-kanone",
+      "domain": null,
+      "tagline": "Ein komplettes Menü in einer Kanonenkugel-Kapsel, Salat zuerst und Tiramisu zuletzt, per Parabel direkt in deinen Vorgarten.",
+      "punkte": 7
+    },
+    {
       "folge": 75,
       "ideeMatch": "Badewannen-Control",
       "slug": "badewannen-control",
@@ -562,6 +586,6 @@
       "punkte": null
     }
   ],
-  "count": 67,
-  "updatedAt": "2026-11-17T06:24:39.622Z"
+  "count": 73,
+  "updatedAt": "2026-12-22T09:08:59.042Z"
 }

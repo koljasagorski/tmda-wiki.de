@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-01T06:25:57.839Z",
-  "count": 430,
+  "updatedAt": "2026-12-22T09:08:45.868Z",
+  "count": 449,
   "items": [
     {
       "ort": "Berlin",
@@ -181,6 +181,13 @@
       "folgen": [
         33,
         37
+      ]
+    },
+    {
+      "ort": "Area 51",
+      "folgen": [
+        36,
+        78
       ]
     },
     {
@@ -1146,12 +1153,6 @@
     },
     {
       "ort": "Sin Island",
-      "folgen": [
-        36
-      ]
-    },
-    {
-      "ort": "Area 51",
       "folgen": [
         36
       ]
@@ -2666,6 +2667,120 @@
       "ort": "Harz (Ferienwohnung Fynns, 80% Baumverlust durch Borkenkäfer)",
       "folgen": [
         75
+      ]
+    },
+    {
+      "ort": "Duisburg und Bonn (Militärstationen, von denen aus die Gutlasch-Kapseln abgeschossen werden)",
+      "folgen": [
+        76
+      ]
+    },
+    {
+      "ort": "Soho House (wo ein Halbstarker mit dem Leihroller gestürzt ist)",
+      "folgen": [
+        76
+      ]
+    },
+    {
+      "ort": "Klimaland (Show am 16. und 17. Dezember, Fynns Gelände)",
+      "folgen": [
+        76
+      ]
+    },
+    {
+      "ort": "Hoover-Staudamm (RF)",
+      "folgen": [
+        76
+      ]
+    },
+    {
+      "ort": "Berlin (Konferenz Future of Festivals, Galerie BAAM)",
+      "folgen": [
+        77
+      ]
+    },
+    {
+      "ort": "Hamburg, Wilhelmsburg, Wilhelmshaven (fiktives Herrschaftsgebiet von Jonas von Schwan)",
+      "folgen": [
+        77
+      ]
+    },
+    {
+      "ort": "Sachsen-Anhalt, Sachsen, Rheinland-Pfalz (Herrschaftsgebiete im Heritage-Score)",
+      "folgen": [
+        77
+      ]
+    },
+    {
+      "ort": "Buxtehude ('Born in Buxtehude Town')",
+      "folgen": [
+        77
+      ]
+    },
+    {
+      "ort": "Bambule (Wagenplatz in Hamburg)",
+      "folgen": [
+        77
+      ]
+    },
+    {
+      "ort": "Weißensee (Ziel der fiktiven Zwangsumsiedlung)",
+      "folgen": [
+        77
+      ]
+    },
+    {
+      "ort": "Kliemannsland (Minibagger-Welten)",
+      "folgen": [
+        77
+      ]
+    },
+    {
+      "ort": "Kliemannsland (Ort der Liveshows am 16./17. Dezember, Live-Podcasts 2027, Motocross-Strecke)",
+      "folgen": [
+        78
+      ]
+    },
+    {
+      "ort": "Bremen (Bierladen 'Nasser Stiefel' im kleinsten Haus Deutschlands, Übernachtungen nur noch bis ca. April)",
+      "folgen": [
+        78
+      ]
+    },
+    {
+      "ort": "Vietnam (Fynns Reise im Januar)",
+      "folgen": [
+        78
+      ]
+    },
+    {
+      "ort": "Bali (Schauplatz des Caro-Wahl-Romans, Buch-Schreib-Fantasie)",
+      "folgen": [
+        78
+      ]
+    },
+    {
+      "ort": "Tschechien (Paintball auf Klassenfahrt)",
+      "folgen": [
+        78
+      ]
+    },
+    {
+      "ort": "Leipzig (vermutete Schuhcreme-Fabrik im alten Backsteingebäude)",
+      "folgen": [
+        78
+      ]
+    },
+    {
+      "ort": "Mars",
+      "folgen": [
+        78
+      ]
+    },
+    {
+      "ort": "Nordkorea",
+      "folgen": [
+        78
       ]
     }
   ]
