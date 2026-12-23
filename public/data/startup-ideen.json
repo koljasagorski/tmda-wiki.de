@@ -1,7 +1,34 @@
 {
-  "updatedAt": "2026-12-01T06:25:57.839Z",
-  "count": 70,
+  "updatedAt": "2026-12-22T09:08:45.868Z",
+  "count": 73,
   "items": [
+    {
+      "folge": 78,
+      "datum": "2026-12-22",
+      "idee": "Mentolsperre — Zungen-Mundschiene gegen Morgenmundgeruch",
+      "beschreibung": "Eine Art Mundschiene mit dem Negativ der oberen und unteren Zähne, dazwischen eine Kammer, in der die Zunge wie in einem Kondom eingeschlossen wird; eine Gummilippe hinten deckt den Rachenraum ab, sodass man nur durch die Nase atmet. In einer Öffnung zwischen Zunge und Zahn steckt eine Art Spieluhr, die beim Ausatmen Töne oder Sätze abspielt (Vogelgeräusche, Walgeräusche, 'Ich liebe dich', 'Du bi…",
+      "punkte": 3,
+      "max_punkte": 24,
+      "begruendung": "Morgens nach dem Aufwachen riecht der Atem schlecht, weil sich über Nacht etwas auf der Zunge ablagert und im Liegen Magensäure-Gerüche nach oben steigen. Man möchte die Freundin direkt nach dem Aufwachen küssen, ohne vorher Zähne putzen z…"
+    },
+    {
+      "folge": 77,
+      "datum": "2026-12-15",
+      "idee": "Schloss & Schaft — Dating-Plattform für den Adel",
+      "beschreibung": "Eine geschlossene Dating-App, auf der Adlige unter sich bleiben. Jedes Profil zeigt zuerst das Wappen, dazu Heritage und Stammbaum sowie eine Deutschlandkarte mit dem Herrschaftsgebiet in Quadratmetern. Beim Hovern über einen Kandidaten (z.B. 'Jonas von Schwan') sieht man, welches Land eine Hochzeit dazubringen würde. Scores: Verwandtschafts-/Risiko-Score für gemeinsame Kinder, ein sich multipliz…",
+      "punkte": 9,
+      "max_punkte": 24,
+      "begruendung": "Adlige wollen unter sich bleiben, kennen sich innerhalb Deutschlands, aber darüber hinaus kaum — und haben dadurch ein hohes Risiko, unwissentlich Verwandte zu heiraten. Die Plattform soll sicherstellen, dass Stammbäume sauber zusammenpass…"
+    },
+    {
+      "folge": 76,
+      "datum": "2026-12-08",
+      "idee": "Gutlasch-Kanone (Foodblaster) — Schicht-Mahlzeit in der Kanonenkugel-Kapsel",
+      "beschreibung": "Eine Kapsel in Kanonenkugel- bzw. Rohrpost-Form (etwa unterarmlang, aerodynamische Spitze, Edelstahl oder Alu) ist von oben nach unten in Schichten mit einer Mahlzeit befüllt. Nach dem Prinzip von Ed von Schleck drückt man unten, und zuerst landet Grünzeug (Salat/Spinat) im Mund, damit der Blutzucker-Peak ausbleibt. Ebene für Ebene rastet die Kapsel ein und gibt Zeit zum Schlucken: Brokkoli, Kart…",
+      "punkte": 7,
+      "max_punkte": 24,
+      "begruendung": "Kochen ist ätzend: auspacken, braten, alles ins Esszimmer schleppen. Bofrost und Essen auf Rädern liefern in Alu-Fächern, was nicht optimal ist, und YFood will Fynn nicht trinken. Die Kapsel nimmt einem alle Arbeit ab und zwingt zur gesund…"
+    },
     {
       "folge": 75,
       "datum": "2026-12-01",

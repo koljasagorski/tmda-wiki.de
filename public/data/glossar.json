@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-01T06:25:57.839Z",
-  "count": 333,
+  "updatedAt": "2026-12-22T09:08:45.868Z",
+  "count": 351,
   "items": [
     {
       "begriff": "1-Prozent-Regel",
@@ -11,6 +11,11 @@
       "begriff": "100-Minuten-Stunde",
       "bedeutung": "Fynns Startup-Idee: Dezimales Zeitsystem mit 100 Sekunden pro Minute, 100 Minuten pro Stunde und 10 Stunden pro Tag. Ziel: Vereinfachung von Pace-Berechnungen beim Laufen — und von Zeitrechnung generell.",
       "folge": 57
+    },
+    {
+      "begriff": "11Bar",
+      "bedeutung": "Rap-Battle-Format mit nur elf statt sechzehn Bars. Der auflösende letzte Satz fehlt, sodass jede Zeile als offene Frage stehen bleibt.",
+      "folge": 76
     },
     {
       "begriff": "1F1P",
@@ -46,6 +51,11 @@
       "begriff": "Additives Denken",
       "bedeutung": "Psychologisches Konzept (Christian Weners Lego-Brücken-Beispiel): Menschen tendieren dazu, Probleme durch Hinzufügen zu lösen, obwohl Weglassen oft effizienter wäre.",
       "folge": 74
+    },
+    {
+      "begriff": "Adelstadel",
+      "bedeutung": "Fiktive Dating-Show zur App auf einer süddeutschen Berghütte, bei Joyn oder RTL.",
+      "folge": 77
     },
     {
       "begriff": "Affenindex",
@@ -96,6 +106,11 @@
       "begriff": "Atompartnerpakt-Steuer",
       "bedeutung": "Das Finanzierungsmodell der Mond-Idee: 20% der zusaetzlichen Nordsee-Tourismuseinnahmen werden jaehrlich an alle am Atomraketenprogramm zur Mondzerstoerung beteiligten Nationalstaaten ausgeschuettet.",
       "folge": 53
+    },
+    {
+      "begriff": "Audio Twin",
+      "bedeutung": "Spotify-Wrapped-Feature, das Nutzer mit ähnlichem Musikgeschmack zeigt. In der Folge geht es um einen Nutzer, dessen Audio-Twin ein 42-Jähriger aus Nordkorea ist.",
+      "folge": 78
     },
     {
       "begriff": "August da",
@@ -423,6 +438,11 @@
       "folge": 64
     },
     {
+      "begriff": "Eistrick",
+      "bedeutung": "Methode, schwere Lasten rückstandslos abzusetzen: Eiswürfel als Abstandshalter, die langsam schmelzen. Basis für Fynns Eiswürfel-Tray-Idee zum Türeneinhängen.",
+      "folge": 77
+    },
+    {
       "begriff": "Enhanced Games",
       "bedeutung": "Doping-erlaubte Konkurrenz zu Olympia (Peter Thiel, Marius Angermayer) mit Doping-Shop und hohen Preisgeldern (100k Teilnahme, 250k Sieg, 1 Mio fuer einen Weltrekord).",
       "folge": 50
@@ -513,6 +533,11 @@
       "folge": 18
     },
     {
+      "begriff": "Fraktal-RF",
+      "bedeutung": "Nisses Random Fakten am Ende der Folge: drei RFs, von denen der dritte selbst aus drei RFs besteht, also selbstähnlich wie ein Fraktal.",
+      "folge": 76
+    },
+    {
       "begriff": "Frau Grundwald",
       "bedeutung": "Fynns Grundschullehrerin, Synonym fuer fehlende Foerderung in der Kindheit",
       "folge": 5
@@ -578,6 +603,11 @@
       "folge": 56
     },
     {
+      "begriff": "Gutlasch-Kanone",
+      "bedeutung": "Fynns Startup aus Folge 76 (international: Foodblaster): Eine Schicht-Mahlzeit in einer Kanonenkugel-Kapsel wird von Militärstationen in den Vorgarten geschossen und von unten nach oben herausgedrückt, Salat zuerst und Tiramisu zuletzt. Ni…",
+      "folge": 76
+    },
+    {
       "begriff": "Halbpervers / Vollpervers",
       "bedeutung": "Fynns und Nisses Skala für Grenzüberschreitungen: Halbpervers = anschauen, Fernglas beim Konzert, abfällige Blicke. Vollpervers = Till Lindemann-Level, aktive Übergriffigkeit. Der Übergang liegt bei 51% — 'diese Grenze, da bin ich nicht da…",
       "folge": 58
@@ -616,6 +646,11 @@
       "begriff": "Healcher / Hilcher",
       "bedeutung": "Joker-Karte, mit der man als Interviewer in eine defensive Rolle wechseln kann",
       "folge": 29
+    },
+    {
+      "begriff": "Hedge",
+      "bedeutung": "Absicherung durch eine Gegenwette. Nach der These der Folge ist jede Boyband ein Hedge gegen die Boyband selbst.",
+      "folge": 76
     },
     {
       "begriff": "Hello Flowers",
@@ -746,6 +781,11 @@
       "begriff": "Kampfflugzeuge",
       "bedeutung": "Drittes K des Titels: Nisses Opa als 16-jaehriger Kampfpilot und die Kumpels, die bei einem Testflug nach Belgien desertieren - plus Fynns und Nisses eigene Kleinflugzeug-Abenteuer.",
       "folge": 55
+    },
+    {
+      "begriff": "Kapselabfuhr",
+      "bedeutung": "Fynns Lösung für die leeren Gutlasch-Kapseln: Die Post sammelt die Metallkapseln wieder ein und behält so halbwegs ihre Jobs.",
+      "folge": 76
     },
     {
       "begriff": "KaSim",
@@ -883,6 +923,11 @@
       "folge": 70
     },
     {
+      "begriff": "Lash",
+      "bedeutung": "Slang für stark bekifft. Fynn spielt mit dem Wort beim Namen Gutlasch: Lash ist eher schwer und geerdet, das Gegenteil von high.",
+      "folge": 76
+    },
+    {
       "begriff": "Lazy Eye",
       "bedeutung": "Schwaches Auge, das beim Test wegdriftet; Augen-Selbsttest mit Hand zuhalten und schnell wechseln",
       "folge": 26
@@ -943,6 +988,11 @@
       "folge": 52
     },
     {
+      "begriff": "LSF",
+      "bedeutung": "Lichtschutzfaktor. Fynn findet 'LFS' die schnittigere Abkürzung.",
+      "folge": 77
+    },
+    {
       "begriff": "Mach deine Scheiße Tag",
       "bedeutung": "Nisses erfundener Tag am ersten Sonntag im Jahr, an dem alle aufgeschobenen Erledigungen gemacht werden",
       "folge": 9
@@ -966,6 +1016,11 @@
       "begriff": "Mau-Dynastie",
       "bedeutung": "Imaginierte ehemalige aegyptische Dynastie (weil Katzen 'Mau' hiessen)",
       "folge": 40
+    },
+    {
+      "begriff": "Mentolsperre",
+      "bedeutung": "Fynns Startup aus Folge 78: Mundschiene mit Zungenkammer, Rachen-Gummilippe, Spieluhr-Sprüchen und Speichel-'Orakel' gegen Morgenmundgeruch. Fynn gibt sich selbst 2 Punkte, Nisse vergibt 3/24.",
+      "folge": 78
     },
     {
       "begriff": "Mikromord",
@@ -1038,6 +1093,11 @@
       "folge": 32
     },
     {
+      "begriff": "Necessary",
+      "bedeutung": "Running Gag der Folge: Wort aus dem Klopapier-Patent, laut dem das Blatt von der Wand weg hängen muss. Auch Fynns Fliesenleger soll es gesagt haben.",
+      "folge": 78
+    },
+    {
       "begriff": "Nico Mentos",
       "bedeutung": "Witziger Hypothetischer Promo-Deal: Nico Santos verkauft seinen Namen an Mentos.",
       "folge": 20
@@ -1076,6 +1136,16 @@
       "begriff": "Open Claw",
       "bedeutung": "KI-Assistent von Peter Steinberg, der sich selbst Skills installieren kann und in WhatsApp lebt",
       "folge": 34
+    },
+    {
+      "begriff": "Optionsschein-Eltern",
+      "bedeutung": "Bei Schloss & Schaft finanzieren Eltern ihre Kinder (Fake Lashes, Fotoshootings, Kleider) wie eine Börsenwette, um das Herrschaftsgebiet zu erweitern.",
+      "folge": 77
+    },
+    {
+      "begriff": "Orakel",
+      "bedeutung": "Wortspiel mit 'Rakel' (Abziehwerkzeug aus der Werbetechnik): das Bauteil der Mentolsperre, das den Zungenstamm reinigt und Speichel wegdrückt. 'Das Orakel für orale Bereiche.'",
+      "folge": 78
     },
     {
       "begriff": "OWB",
@@ -1141,6 +1211,11 @@
       "begriff": "Pisse auf dem Schrank",
       "bedeutung": "Die Silvester-Tradition von Steven Joerns: jaehrlich in ein Glas pinkeln, es auf den Schrank stellen und verschimmeln lassen ('alle Versuche') - Titelgeber der Folge.",
       "folge": 51
+    },
+    {
+      "begriff": "Playboy 51",
+      "bedeutung": "Bekannt aus Arabella-Talkshows, in der Folge als Wortspiel mit Area 51. Wurde per Instagram als Podcast-Gast angefragt.",
+      "folge": 78
     },
     {
       "begriff": "Plus Quam Perfekt",
@@ -1301,6 +1376,11 @@
       "begriff": "Schlag den Aaron",
       "bedeutung": "TV-Format bei ProSieben als Nachfolger von Schlag den Raab/Star, in dem Aaron Troschke als der zu Schlagende antritt. Aaron Troschke ist nach einem viralen Hänge-Duell zur Kultfigur geworden.",
       "folge": 71
+    },
+    {
+      "begriff": "Schloss & Schaft",
+      "bedeutung": "Fynns Startup aus Folge 77: geschlossene Dating-Plattform für den Adel mit Wappen, Stammbaum, Herrschaftsgebiet-Karte sowie Heritage- und Zucht-Score. Wortspiel aus 'geschlossene Gesellschaft'. Nisse: 9/24.",
+      "folge": 77
     },
     {
       "begriff": "Schlotterfit",
@@ -1553,6 +1633,11 @@
       "folge": 19
     },
     {
+      "begriff": "Ü-Wagen",
+      "bedeutung": "Übertragungswagen. Brians Camper war früher ein Ü-Wagen; im Knast-Szenario soll damit die Podcast-Übertragung garantiert werden.",
+      "folge": 78
+    },
+    {
       "begriff": "Ullis Ecke - Tales from the Golden Age",
       "bedeutung": "Neue Rubrik mit Anekdoten von Produzenten-Legende Ulli Jonas, der u.a. Eurodance miterfunden hat und mehr goldene/Platin-Schallplatten als Rick Rubin hat. Ersetzt 'Kalles Corner'.",
       "folge": 46
@@ -1666,6 +1751,11 @@
       "begriff": "Zingler / Die Zingler",
       "bedeutung": "Personen, die man über umzingeln.de buchen kann, um jemanden einzukreisen. Verschiedene Packages von einer Person (15 EUR, Leave-a-Little-Space-for-Jesus) bis Querdenker-Größe (8000 Leute).",
       "folge": 48
+    },
+    {
+      "begriff": "Zucht-Score",
+      "bedeutung": "Feature von Schloss & Schaft: bewertet, ob die reinrassigen Hunde und Pferde zweier Adelsfamilien gut zusammenpassen würden.",
+      "folge": 77
     }
   ]
 }

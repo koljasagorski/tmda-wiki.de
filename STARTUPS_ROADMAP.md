@@ -19,11 +19,23 @@ Jede Startup-Idee der Woche aus dem TMDA Podcast bekommt eine eigene **One-Pager
 4. **SEO**: title 50-65 Zeichen, description 140-160, OG-Image
 5. **Linken**: `/startup-ideen` Übersicht erkennt slug-Match automatisch → Link erscheint
 
-## Status — 73/73 LIVE ✅ (Folge 66: kein Startup)
+## Status — 76/76 LIVE ✅ (Folge 66: kein Startup)
 
 **Jede** Startup-Idee aus den Folgen 1-70 hat jetzt eine eigene Page — auch die Spaß-/Low-Score- und ungewerteten Ideen. Jede mit komplett individuellem Design-Stil (kein Stil doppelt). Alle Pages haben oben links einen einheitlichen „← Wiki"-Zurück-Button (injiziert via `scripts/inject-back-button.js`, idempotent).
 
 **Folge 66** („Was macht Xaviers Bentley auf dem Schuldach?!", 2026-09-29, 0:39:10): kein Startup in dieser Folge. Erste Video-Podcast-Folge, thematisch Cancel Culture / Schulgeschichten / Xavier Naidoo. Extrakt und Transkript vorhanden, keine Startup-Page nötig.
+
+### 3/24 (Folge 78)
+
+- [x] **Mentolsperre** · Folge 78 · 3/24 · Technische Blaupause / Blueprint (Barlow Condensed + Space Mono + Architects Daughter, Blueprint-Blau #0b3a8c/#072a68, Linienweiß #e6f0ff, Cyan #7fd6ff, Menthol-Mint #9ff5c9, Warngelb #ffcf4a, Rot #ff6b5a; CSS-Millimeterraster, animiert gezeichnete SVG-Seitenansicht mit Bemaßung und handschriftlichen Callouts, Stückliste Pos. 01–06, interaktive Spieluhr-Programmwahl, Zeichnungs-Schriftfeld mit Bewertung 3/24 und Selbstbewertung 2/24)
+
+### 9/24 (Folge 77)
+
+- [x] **Schloss & Schaft** · Folge 77 · 9/24 · Barock/Rokoko-Ornamentik (Pinyon Script + Cormorant Garamond + Cormorant SC, Weinrot #5a1426/#3a0a17, Gold #b8903a/#e2c47a, Elfenbein #f8f1e2, Pergament #efe3c8, Puderblau #a9c6cc/#5f8a93; SVG-Wappen mit Krone/Burg/Schlüssel und Spruchband „NOBLESSE OBLIGE", Rocaille-Ecken, Kartuschen-Karten, Muschel-Wellenkante, interaktive „Partie"-Vorschau mit Stammbaum-Balken, Siegel „9 von 24")
+
+### 7/24 (Folge 76)
+
+- [x] **Gutlasch-Kanone (Foodblaster)** · Folge 76 · 7/24 · Art Deco / Golden-Twenties-Plakat (Limelight + Poiret One + Josefin Sans, Schwarz #0f0e0c, Nacht #16201f, Petrol #1f4e4a, Gold #c9a23f/#e6c873, Creme #f3ead3, Weinrot #7a1f2b; Sonnenstrahlen-Hero, SVG-Kanone mit Parabel und fliegender Schicht-Kapsel, Kapsel-Querschnitt mit sechs Schichten, Rauten mit römischen Ziffern, Doppelrahmen-Karten, abgeschrägte Tarif-Karten)
 
 ### ungewertet (neue Folgen)
 

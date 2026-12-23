@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mentolsperre – Die Zungen-Mundschiene gegen Morgenatem</title>
+  <meta name="description" content="Mentolsperre: Mundschiene mit Zungenkammer, Rachen-Gummilippe, Spieluhr-Sprüchen und Speichel-Orakel. Nie wieder Morgenatem. Fiktives Startup aus TMDA #78.">
+  <link rel="canonical" href="https://tmda-wiki.de/startup/mentolsperre">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Mentolsperre – Die Zungen-Mundschiene gegen Morgenatem">
+  <meta property="og:description" content="Zunge rein, Gummilippe zu, Orakel an: Die Mentolsperre verriegelt deinen Mund über Nacht. Morgens frisch küssen. Fiktives Startup aus TMDA #78, 3/24 Punkte.">
+  <meta property="og:url" content="https://tmda-wiki.de/startup/mentolsperre">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;600;800&family=Space+Mono:ital,wght@0,400;0,700;1,400&family=Architects+Daughter&display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Product",
+    "name": "Mentolsperre MS-78",
+    "description": "Mundschiene mit Zungenkammer, Rachen-Gummilippe, Spieluhr-Modul und hydraulischem Speichel-Orakel gegen Morgenmundgeruch. Fiktives Konzept aus dem Podcast Teenager mit deutschem Akzent, Folge 78.",
+    "brand": { "@type": "Brand", "name": "Mentolsperre" },
+    "category": "Mundhygiene",
+    "offers": {
+      "@type": "Offer",
+      "priceCurrency": "EUR",
+      "price": "89.00",
+      "availability": "https://schema.org/PreOrder",
+      "description": "Fiktives Konzept aus TMDA #78, keine echte Kaufmöglichkeit"
+    }
+  }
+  </script>
+  <style>
+    :root {
+      --bp:      #0b3a8c;
+      --bp-deep: #072a68;
+      --line:    #e6f0ff;
+      --line-dim: rgba(230,240,255,.55);
+      --grid:    rgba(230,240,255,.08);
+      --grid-major: rgba(230,240,255,.16);
+      --cyan:    #7fd6ff;
+      --mint:    #9ff5c9;
+      --warn:    #ffcf4a;
+      --red:     #ff6b5a;
+    }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Space Mono', ui-monospace, monospace;
+      color: var(--line);
+      background-color: var(--bp);
+      background-image:
+        linear-gradient(var(--grid-major) 1px, transparent 1px),
+        linear-gradient(90deg, var(--grid-major) 1px, transparent 1px),
+        linear-gradient(var(--grid) 1px, transparent 1px),
+        linear-gradient(90deg, var(--grid) 1px, transparent 1px);
+      background-size: 100px 100px, 100px 100px, 20px 20px, 20px 20px;
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+    a { color: var(--cyan); }
+    .sheet {
+      max-width: 1120px;
+      margin: 24px auto;
+      border: 2px solid var(--line);
+      outline: 1px solid var(--line-dim);
+      outline-offset: 6px;
+      position: relative;
+    }
+    @media (max-width: 1180px) { .sheet { margin: 16px; } }
+
+    /* Kopfzeile */
+    .topbar {
+      display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px;
+      border-bottom: 2px solid var(--line);
+      padding: 10px 20px;
+      font-size: .72rem; letter-spacing: .12em; text-transform: uppercase;
+    }
+    .topbar span:nth-child(2) { color: var(--warn); }
+
+    /* Hero */
+    .hero {
+      display: grid; grid-template-columns: 1.05fr 1fr; gap: 0;
+      border-bottom: 2px solid var(--line);
+    }
+    .hero-text { padding: 48px 36px; border-right: 1px dashed var(--line-dim); }
+    .kicker {
+      font-family: 'Architects Daughter', cursive;
+      color: var(--mint); font-size: 1.15rem; margin-bottom: 10px;
+      transform: rotate(-1.5deg); display: inline-block;
+    }
+    h1 {
+      font-family: 'Barlow Condensed', sans-serif; font-weight: 800;
+      font-size: clamp(3rem, 8vw, 5.6rem); line-height: .9;
+      text-transform: uppercase; letter-spacing: .02em;
+    }
+    h1 small {
+      display: block; font-size: .32em; font-weight: 600; letter-spacing: .18em;
+      color: var(--cyan); margin-top: 12px;
+    }
+    .lead { margin: 24px 0 28px; max-width: 46ch; font-size: .95rem; }
+    .btn {
+      display: inline-block; font-family: 'Barlow Condensed', sans-serif; font-weight: 600;
+      font-size: 1.15rem; letter-spacing: .14em; text-transform: uppercase;
+      color: var(--bp-deep); background: var(--mint); text-decoration: none;
+      padding: 12px 26px; border: 2px solid var(--line);
+      box-shadow: 6px 6px 0 var(--line-dim);
+      transition: transform .15s, box-shadow .15s;
+    }
+    .btn:hover { transform: translate(3px,3px); box-shadow: 3px 3px 0 var(--line-dim); }
+    .stamp {
+      display: inline-block; margin-left: 18px; vertical-align: middle;
+      border: 2px solid var(--red); color: var(--red);
+      padding: 4px 10px; font-size: .75rem; letter-spacing: .1em; text-transform: uppercase;
+      transform: rotate(-6deg);
+    }
+    .hero-draw { padding: 24px; display: flex; align-items: center; justify-content: center; }
+    .hero-draw svg { width: 100%; height: auto; max-width: 520px; }
+    .hero-draw text { font-family: 'Space Mono', monospace; fill: var(--line); }
+    .hand { font-family: 'Architects Daughter', cursive !important; }
+    @keyframes dash { to { stroke-dashoffset: 0; } }
+    .draw { stroke-dasharray: 900; stroke-dashoffset: 900; animation: dash 2.6s ease-out forwards; }
+    @keyframes note { 0% { opacity: 0; transform: translate(0,0); } 30% { opacity: 1; } 100% { opacity: 0; transform: translate(40px,-50px); } }
+    .note { animation: note 3s ease-in-out infinite; }
+    .note.n2 { animation-delay: 1s; } .note.n3 { animation-delay: 2s; }
+    @media (prefers-reduced-motion: reduce) { .draw, .note { animation: none; stroke-dashoffset: 0; opacity: 1; } }
+
+    /* Sektionen */
+    section { border-bottom: 2px solid var(--line); }
+    .sec-head {
+      display: flex; align-items: baseline; gap: 16px;
+      padding: 14px 24px; border-bottom: 1px dashed var(--line-dim);
+    }
+    .sec-head .no {
+      font-family: 'Barlow Condensed', sans-serif; font-weight: 800; font-size: 1.6rem;
+      border: 2px solid var(--line); border-radius: 50%; width: 46px; height: 46px;
+      display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0;
+    }
+    h2 {
+      font-family: 'Barlow Condensed', sans-serif; font-weight: 600;
+      font-size: clamp(1.6rem, 4vw, 2.3rem); text-transform: uppercase; letter-spacing: .06em;
+    }
+
+    /* Problem */
+    .problem { display: grid; grid-template-columns: 1fr 1fr; }
+    .problem > div { padding: 28px 24px; }
+    .problem > div:first-child { border-right: 1px dashed var(--line-dim); }
+    .problem h3, .parts h3 {
+      font-family: 'Barlow Condensed', sans-serif; font-weight: 600; font-size: 1.25rem;
+      letter-spacing: .1em; text-transform: uppercase; color: var(--cyan); margin-bottom: 8px;
+    }
+    .problem p { font-size: .9rem; }
+    .problem svg { width: 100%; max-width: 380px; height: auto; display: block; margin: 16px auto 0; }
+
+    /* Stückliste */
+    .parts { display: grid; grid-template-columns: repeat(3, 1fr); }
+    .part { padding: 24px; border-right: 1px dashed var(--line-dim); border-bottom: 1px dashed var(--line-dim); }
+    .part:nth-child(3n) { border-right: none; }
+    .part .pos {
+      font-size: .7rem; letter-spacing: .14em; color: var(--warn); text-transform: uppercase;
+    }
+    .part p { font-size: .85rem; }
+    .part svg { width: 64px; height: 64px; margin-bottom: 8px; }
+
+    /* Spieluhr-Modul */
+    .tunes { padding: 28px 24px; }
+    .tunes p.intro { font-size: .9rem; max-width: 70ch; margin-bottom: 18px; }
+    .chips { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 18px; }
+    .chip {
+      font-family: 'Space Mono', monospace; font-size: .8rem;
+      background: transparent; color: var(--line); cursor: pointer;
+      border: 1px solid var(--line); padding: 8px 14px;
+    }
+    .chip[aria-pressed="true"] { background: var(--line); color: var(--bp-deep); }
+    .chip.hard[aria-pressed="true"] { background: var(--red); border-color: var(--red); color: #fff; }
+    .readout {
+      border: 2px solid var(--line); background: var(--bp-deep);
+      padding: 18px 20px; min-height: 84px;
+      display: flex; align-items: center; gap: 16px;
+    }
+    .readout .lbl { font-size: .7rem; letter-spacing: .14em; color: var(--cyan); text-transform: uppercase; white-space: nowrap; }
+    .readout .out { font-family: 'Architects Daughter', cursive; font-size: 1.3rem; color: var(--mint); }
+
+    /* Spezifikationen */
+    .specs { width: 100%; border-collapse: collapse; font-size: .85rem; }
+    .specs th, .specs td { text-align: left; padding: 12px 24px; border-bottom: 1px dashed var(--line-dim); vertical-align: top; }
+    .specs th { width: 34%; font-weight: 400; color: var(--cyan); text-transform: uppercase; letter-spacing: .08em; font-size: .75rem; }
+    .specs tr:last-child th, .specs tr:last-child td { border-bottom: none; }
+
+    /* CTA + Schriftfeld */
+    .cta { display: grid; grid-template-columns: 1.3fr 1fr; }
+    .cta-main { padding: 40px 32px; border-right: 2px solid var(--line); }
+    .cta-main blockquote {
+      font-family: 'Architects Daughter', cursive; font-size: 1.5rem; line-height: 1.35;
+      color: var(--mint); margin-bottom: 8px;
+    }
+    .cta-main cite { font-style: normal; font-size: .75rem; letter-spacing: .1em; color: var(--line-dim); text-transform: uppercase; }
+    .cta-main .btn { margin-top: 26px; }
+    .titleblock { display: grid; grid-template-columns: 1fr 1fr; font-size: .72rem; }
+    .titleblock div { padding: 10px 14px; border-bottom: 1px solid var(--line-dim); border-right: 1px solid var(--line-dim); }
+    .titleblock div:nth-child(2n) { border-right: none; }
+    .titleblock b { display: block; font-size: .62rem; letter-spacing: .14em; color: var(--cyan); text-transform: uppercase; font-weight: 400; }
+    .titleblock .big { grid-column: 1 / -1; border-right: none; font-family: 'Barlow Condensed', sans-serif; font-size: 1.6rem; font-weight: 800; text-transform: uppercase; }
+    .titleblock .score { color: var(--warn); font-family: 'Barlow Condensed', sans-serif; font-size: 2rem; font-weight: 800; }
+
+    footer {
+      padding: 18px 24px 22px; text-align: center; font-size: .75rem; color: var(--line-dim);
+    }
+    footer .disclaimer { font-style: italic; margin-bottom: 6px; font-size: .7rem; }
+    footer a { color: var(--line); }
+
+    @media (max-width: 820px) {
+      .hero, .problem, .cta { grid-template-columns: 1fr; }
+      .hero-text { border-right: none; border-bottom: 1px dashed var(--line-dim); padding: 32px 20px; }
+      .problem > div:first-child { border-right: none; border-bottom: 1px dashed var(--line-dim); }
+      .parts { grid-template-columns: 1fr 1fr; }
+      .part:nth-child(3n) { border-right: 1px dashed var(--line-dim); }
+      .part:nth-child(2n) { border-right: none; }
+      .cta-main { border-right: none; border-bottom: 2px solid var(--line); padding: 32px 20px; }
+      .specs th, .specs td { display: block; width: 100%; padding: 8px 20px; }
+      .specs th { border-bottom: none; padding-top: 14px; }
+      .stamp { margin: 16px 0 0; }
+    }
+    @media (max-width: 520px) {
+      .parts { grid-template-columns: 1fr; }
+      .part { border-right: none !important; }
+      .readout { flex-direction: column; align-items: flex-start; }
+    }
+  </style>
+</head>
+<body>
+<!-- tmda-back: einheitlicher Zurück-zum-Wiki-Button (via scripts/inject-back-button.js) -->
+<style id="tmda-back-style">
+#tmda-back{position:fixed!important;top:16px;left:16px;z-index:2147483000!important;display:inline-flex;align-items:center;gap:7px;padding:9px 15px 9px 12px;margin:0;font:600 14px/1 ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif!important;color:#fff!important;text-decoration:none!important;background:rgba(22,13,26,.6)!important;border:1px solid rgba(255,255,255,.3)!important;border-radius:999px!important;backdrop-filter:blur(9px) saturate(160%);-webkit-backdrop-filter:blur(9px) saturate(160%);box-shadow:0 6px 22px -8px rgba(0,0,0,.55);transition:background .18s ease,transform .18s ease,border-color .18s ease;}
+#tmda-back:hover{background:rgba(240,147,224,.92)!important;color:#2a0c25!important;border-color:rgba(240,147,224,.6)!important;transform:translateY(-1px);}
+#tmda-back .tb-arrow{font-size:16px;line-height:1;}
+@media print{#tmda-back{display:none!important;}}
+</style>
+<a href="/startup-ideen" id="tmda-back" aria-label="Zurück zum TMDA-Wiki"><span class="tb-arrow" aria-hidden="true">←</span>Wiki</a>
+
+<div class="sheet">
+
+  <div class="topbar">
+    <span>Blatt 1/1 · Zeichnung MS-78</span>
+    <span>Status: Prototyp · nicht zur Fertigung freigegeben</span>
+    <span>Maßstab 1:1 (Mund)</span>
+  </div>
+
+  <!-- HERO -->
+  <header class="hero">
+    <div class="hero-text">
+      <span class="kicker">Nie wieder Morgenatem.</span>
+      <h1>Mentol&shy;sperre<small>Zungen-Mundschiene · Modell MS-78</small></h1>
+      <p class="lead">Über Nacht lagert sich was auf deiner Zunge ab, im Liegen steigt die Magensäure nach oben. Die Mentolsperre schließt die Zunge einfach weg: Zahn-Negativ oben und unten, Zungenkammer, Gummilippe vor dem Rachen. Morgens Schrauben lösen, Speichel ablassen, frisch küssen.</p>
+      <a class="btn" href="#cta">Jetzt verriegeln</a>
+      <span class="stamp">Atmung nur durch die Nase</span>
+    </div>
+    <div class="hero-draw" aria-hidden="true">
+      <svg viewBox="0 0 520 420" fill="none" stroke="#e6f0ff" stroke-width="2">
+        <!-- Schienenkörper Seitenansicht -->
+        <path class="draw" d="M70 170 Q90 110 200 105 L360 105 Q430 108 450 160 L450 250 Q430 305 360 310 L200 310 Q90 305 70 250 Z"/>
+        <!-- Obere Zahnreihe (Negativ) -->
+        <path class="draw" d="M110 150 l18 22 l18 -22 l18 22 l18 -22 l18 22 l18 -22 l18 22 l18 -22 l18 22 l18 -22 l18 22 l18 -22 l18 22 l18 -22" stroke="#7fd6ff"/>
+        <!-- Untere Zahnreihe -->
+        <path class="draw" d="M110 268 l18 -22 l18 22 l18 -22 l18 22 l18 -22 l18 22 l18 -22 l18 22 l18 -22 l18 22 l18 -22 l18 22 l18 -22 l18 22" stroke="#7fd6ff"/>
+        <!-- Zungenkammer -->
+        <path class="draw" d="M130 210 Q200 185 300 195 Q370 200 395 210 Q370 222 300 226 Q200 236 130 210 Z" stroke="#9ff5c9" stroke-dasharray="6 5"/>
+        <!-- Gummilippe -->
+        <path class="draw" d="M450 175 Q485 210 450 245" stroke="#ffcf4a" stroke-width="3"/>
+        <!-- Spieluhr -->
+        <rect x="40" y="195" width="34" height="30" rx="3"/>
+        <circle cx="57" cy="210" r="7"/>
+        <line x1="57" y1="203" x2="57" y2="210"/>
+        <!-- Rakel / Orakel -->
+        <rect x="405" y="196" width="10" height="28" fill="#0b3a8c" stroke="#ff6b5a"/>
+        <line x1="410" y1="196" x2="410" y2="150" stroke="#ff6b5a"/>
+        <!-- Schrauben -->
+        <g stroke="#e6f0ff"><circle cx="200" cy="120" r="6"/><line x1="195" y1="120" x2="205" y2="120"/>
+        <circle cx="360" cy="120" r="6"/><line x1="355" y1="120" x2="365" y2="120"/></g>
+        <!-- Noten -->
+        <g fill="#9ff5c9" stroke="none">
+          <text class="note" x="20" y="185" font-size="22">&#9834;</text>
+          <text class="note n2" x="8" y="200" font-size="18">&#9835;</text>
+          <text class="note n3" x="26" y="175" font-size="16">&#9834;</text>
+        </g>
+        <!-- Bemaßung -->
+        <g stroke="#e6f0ff" stroke-width="1">
+          <line x1="70" y1="350" x2="450" y2="350"/>
+          <line x1="70" y1="340" x2="70" y2="360"/><line x1="450" y1="340" x2="450" y2="360"/>
+          <line x1="485" y1="105" x2="485" y2="310"/>
+          <line x1="475" y1="105" x2="495" y2="105"/><line x1="475" y1="310" x2="495" y2="310"/>
+        </g>
+        <text x="225" y="372" font-size="12" stroke="none">62,0 mm</text>
+        <text x="500" y="214" font-size="12" stroke="none" transform="rotate(90 500 214)">38,5</text>
+        <!-- Callouts -->
+        <g stroke="#e6f0ff" stroke-width="1">
+          <line x1="260" y1="210" x2="300" y2="60"/><line x1="460" y1="210" x2="470" y2="60"/>
+          <line x1="410" y1="150" x2="390" y2="60"/><line x1="57" y1="225" x2="40" y2="400"/>
+        </g>
+        <g stroke="none" font-size="13">
+          <text class="hand" x="270" y="52">Zungenkammer</text>
+          <text class="hand" x="440" y="52">Gummilippe</text>
+          <text class="hand" x="350" y="30">„Orakel"</text>
+          <text class="hand" x="10" y="414">Spieluhr-Modul</text>
+        </g>
+      </svg>
+    </div>
+  </header>
+
+  <!-- PROBLEM -->
+  <section aria-labelledby="h-problem">
+    <div class="sec-head"><span class="no">1</span><h2 id="h-problem">Befund: Der Morgen riecht</h2></div>
+    <div class="problem">
+      <div>
+        <h3>Ursache A · Zungenbelag</h3>
+        <p>Nachts setzt sich etwas auf die Zunge. Was genau, weiß keiner. Fest steht: Der Geruch verändert sich bis zum Aufwachen. Und genau dann willst du deine Freundin küssen, ohne die Luft anzuhalten.</p>
+        <h3 style="margin-top:22px">Ursache B · Badewannen-Effekt</h3>
+        <p>Im Liegen bist du wie eine Badewanne mit der letzten Pfütze drin. Magensäure und Gerüche wandern nach oben statt Richtung der, sagen wir, riechbaren Ausgänge.</p>
+      </div>
+      <div>
+        <h3>Querschnitt · Liegeposition</h3>
+        <svg viewBox="0 0 380 200" fill="none" stroke="#e6f0ff" stroke-width="2" aria-hidden="true">
+          <path d="M20 140 L320 140 Q350 140 355 115 Q360 85 330 80 L300 80" />
+          <circle cx="330" cy="95" r="34"/>
+          <path d="M40 140 Q60 120 120 120 L300 120" stroke-dasharray="5 5" stroke="#7fd6ff"/>
+          <path d="M150 128 Q200 110 260 116 Q300 110 322 104" stroke="#ff6b5a" stroke-width="2.5"/>
+          <polygon points="322,104 312,100 314,110" fill="#ff6b5a" stroke="none"/>
+          <path d="M20 160 L360 160" stroke-width="1"/>
+          <text x="140" y="185" font-family="Space Mono" font-size="11" fill="#e6f0ff" stroke="none">Magensäure-Vektor →</text>
+          <text x="20" y="40" font-family="Architects Daughter" font-size="15" fill="#9ff5c9" stroke="none">Pfütze steigt auf. Nicht gut.</text>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <!-- STÜCKLISTE -->
+  <section aria-labelledby="h-parts">
+    <div class="sec-head"><span class="no">2</span><h2 id="h-parts">Stückliste</h2></div>
+    <div class="parts">
+      <div class="part">
+        <svg viewBox="0 0 64 64" fill="none" stroke="#7fd6ff" stroke-width="2"><path d="M6 22 l8 10 l8 -10 l8 10 l8 -10 l8 10 l8 -10 l8 10"/><path d="M6 46 l8 -10 l8 10 l8 -10 l8 10 l8 -10 l8 10 l8 -10"/></svg>
+        <div class="pos">Pos. 01</div>
+        <h3>Zahn-Negativ</h3>
+        <p>Oben Zähne, unten Zähne, als Abdruck. Du beißt dich nicht, du reißt dir nichts ab.</p>
+      </div>
+      <div class="part">
+        <svg viewBox="0 0 64 64" fill="none" stroke="#9ff5c9" stroke-width="2"><path d="M8 32 Q24 18 44 24 Q56 28 58 32 Q56 36 44 40 Q24 46 8 32Z" stroke-dasharray="4 3"/></svg>
+        <div class="pos">Pos. 02</div>
+        <h3>Zungenkammer</h3>
+        <p>Die Zunge wird übergestülpt wie ein Kondom und komplett verschlossen. Kein Kontakt, keine Ablagerung.</p>
+      </div>
+      <div class="part">
+        <svg viewBox="0 0 64 64" fill="none" stroke="#ffcf4a" stroke-width="3"><path d="M24 10 Q52 32 24 54"/></svg>
+        <div class="pos">Pos. 03</div>
+        <h3>Gummilippe</h3>
+        <p>Dichtet den Rachenraum ab, wie die Lippe an der Glasscheibe der Badewanne. Geatmet wird durch die Nase.</p>
+      </div>
+      <div class="part">
+        <svg viewBox="0 0 64 64" fill="none" stroke="#e6f0ff" stroke-width="2"><rect x="14" y="18" width="36" height="28" rx="3"/><circle cx="32" cy="32" r="8"/><line x1="32" y1="24" x2="32" y2="32"/></svg>
+        <div class="pos">Pos. 04</div>
+        <h3>Spieluhr-Modul</h3>
+        <p>Sitzt im Loch zwischen Zunge und Zahn. Beim Ausatmen pfeift es Töne oder Sätze durch.</p>
+      </div>
+      <div class="part">
+        <svg viewBox="0 0 64 64" fill="none" stroke="#ff6b5a" stroke-width="2"><rect x="28" y="26" width="8" height="28"/><line x1="32" y1="26" x2="32" y2="8"/><path d="M20 54 L44 54"/></svg>
+        <div class="pos">Pos. 05</div>
+        <h3>Das Orakel</h3>
+        <p>Ein hydraulischer Rakel, das Orakel für orale Bereiche. Reinigt den Zungenstamm und drückt Speichel nach hinten und vorne raus.</p>
+      </div>
+      <div class="part">
+        <svg viewBox="0 0 64 64" fill="none" stroke="#e6f0ff" stroke-width="2"><circle cx="32" cy="32" r="14"/><line x1="22" y1="32" x2="42" y2="32"/><path d="M32 46 L32 58" stroke-dasharray="3 3"/></svg>
+        <div class="pos">Pos. 06</div>
+        <h3>Sicherungsschrauben</h3>
+        <p>Halten den Frontbereich samt Hydraulik. Morgens ca. 15 Minuten lösen, dann den Stecker ziehen. Alles für die Liebe.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SPIELUHR -->
+  <section aria-labelledby="h-tunes">
+    <div class="sec-head"><span class="no">3</span><h2 id="h-tunes">Spieluhr-Programm wählen</h2></div>
+    <div class="tunes">
+      <p class="intro">Alles, was dir die Eltern in der Kindheit nicht gesagt haben, holt die Mentolsperre beim Ausatmen nach. Unterbewusst, die ganze Nacht.</p>
+      <div class="chips" role="group" aria-label="Spieluhr-Programm">
+        <button class="chip" aria-pressed="true" data-out="„Du bist okay, so wie du bist.“">Motivational Tapes</button>
+        <button class="chip" aria-pressed="false" data-out="„Ich liebe dich.“">Romantik</button>
+        <button class="chip" aria-pressed="false" data-out="♪ tschilp tschilp ♪ (Bird Sounds)">Vogelgezwitscher</button>
+        <button class="chip" aria-pressed="false" data-out="♪ uuuuoooooh ♪ (Walgesang zum Einschlafen)">Walgeräusche</button>
+        <button class="chip hard" aria-pressed="false" data-out="„Steh auf, beweg dich, geh trainieren!“">März-Edition</button>
+      </div>
+      <div class="readout" aria-live="polite">
+        <span class="lbl">Ausgabe beim Ausatmen</span>
+        <span class="out" id="out">„Du bist okay, so wie du bist.“</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- SPECS -->
+  <section aria-labelledby="h-specs">
+    <div class="sec-head"><span class="no">4</span><h2 id="h-specs">Technische Daten</h2></div>
+    <table class="specs">
+      <tr><th>Atmung</th><td>ausschließlich nasal</td></tr>
+      <tr><th>Speichel-Rückhalt</th><td>Damm hinter der Zunge, morgens ca. 2 l Ablass</td></tr>
+      <tr><th>Rüstzeit morgens</th><td>ca. 15 min (Sicherungsschrauben, Hydraulik, Stecker)</td></tr>
+      <tr><th>Optik</th><td>erinnert an die Maske von Bane aus Batman</td></tr>
+      <tr><th>Nebenwirkung</th><td>vollgesabberter Pyjama, Erstickungsgefühl. Dafür riechst du gut.</td></tr>
+      <tr><th>Leitsatz</th><td>Wer gut riechen will, der muss leiden.</td></tr>
+    </table>
+  </section>
+
+  <!-- CTA -->
+  <section id="cta" class="cta" aria-labelledby="h-cta">
+    <div class="cta-main">
+      <h2 id="h-cta" style="margin-bottom:18px">Freigabe durch die Jury</h2>
+      <blockquote>„Ich gebe drei. Weil ich gut fand, dass du selber in der Selbstreflektion gemerkt hast, dass es nicht geil ist. Das nennt man Wachstum.“</blockquote>
+      <cite>Nisse, TMDA #78</cite>
+      <p style="margin-top:18px;font-size:.88rem">Selbst der Erfinder gab sich nur zwei Punkte und verwies auf eine schäumende Menthol-Brausetablette. Wir bauen trotzdem weiter.</p>
+      <a class="btn" href="/folge/78">Pitch anhören</a>
+    </div>
+    <div class="titleblock">
+      <div class="big">Mentolsperre MS-78</div>
+      <div><b>Gezeichnet</b>Fynn</div>
+      <div><b>Geprüft</b>Nisse</div>
+      <div><b>Datum</b>22.12.2026</div>
+      <div><b>Folge</b>TMDA #78</div>
+      <div><b>Bewertung</b><span class="score">3/24</span></div>
+      <div><b>Selbstbewertung</b><span class="score">2/24</span></div>
+      <div><b>Material</b>Kunststoff, Gummi, Hydraulik</div>
+      <div><b>Preis (fiktiv)</b>89,00 €</div>
+    </div>
+  </section>
+
+  <footer>
+    <p class="disclaimer">Satire: Die Mentolsperre ist ein rein fiktives Konzept aus dem TMDA-Podcast. Bitte nichts davon nachbauen oder in den Mund stecken.</p>
+    <p>Fiktives Konzept · TMDA #78 · 3/24 · <a href="/folge/78">zur Folge</a> · <a href="/startup-ideen">alle Startups</a></p>
+  </footer>
+
+</div>
+<script>
+  (function () {
+    var chips = document.querySelectorAll('.chip');
+    var out = document.getElementById('out');
+    chips.forEach(function (c) {
+      c.addEventListener('click', function () {
+        chips.forEach(function (o) { o.setAttribute('aria-pressed', 'false'); });
+        c.setAttribute('aria-pressed', 'true');
+        out.textContent = c.getAttribute('data-out');
+      });
+    });
+  })();
+</script>
+</body>
+</html>

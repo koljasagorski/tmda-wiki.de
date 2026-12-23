@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Schloss &amp; Schaft – Die geschlossene Dating-Gesellschaft des Adels</title>
+  <meta name="description" content="Schloss &amp; Schaft: Dating für den Adel mit Wappen, Stammbaum, Herrschaftsgebiet-Karte, Heritage- und Zucht-Score. Fiktives Startup aus TMDA #77, 9 von 24.">
+  <link rel="canonical" href="https://tmda-wiki.de/startup/schloss-und-schaft">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Schloss &amp; Schaft – Die geschlossene Dating-Gesellschaft des Adels">
+  <meta property="og:description" content="Wappen statt Selfie, Stammbaum statt Bio, Hektar statt Hobbys: die Dating-App, in der der Adel unter sich bleibt. Fiktives Startup aus TMDA #77.">
+  <meta property="og:url" content="https://tmda-wiki.de/startup/schloss-und-schaft">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Schloss &amp; Schaft – Dating für den Adel">
+  <meta name="twitter:description" content="Wappen, Stammbaum, Herrschaftsgebiet, Zucht-Score. Fiktives Startup aus TMDA #77 – Nisse: eine schnelle Neun.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Pinyon+Script&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Cormorant+SC:wght@500;700&display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Product",
+    "name": "Schloss & Schaft – Dating-Plattform für den Adel",
+    "description": "Geschlossene Dating-App für Adelige mit Wappen-Profil, Stammbaum, Herrschaftsgebiet-Karte, Heritage-Score, Zucht-Score und Eltern-Finanzierung im Optionsschein-Modell. Fiktives Konzept aus TMDA #77.",
+    "brand": { "@type": "Brand", "name": "Schloss & Schaft" },
+    "category": "Dating-App",
+    "offers": {
+      "@type": "Offer",
+      "priceCurrency": "EUR",
+      "price": "1730.00",
+      "availability": "https://schema.org/PreOrder",
+      "url": "https://tmda-wiki.de/startup/schloss-und-schaft",
+      "description": "Fiktiver Jahresbeitrag ‚Hochwohlgeboren‘ – keine echte Kaufmöglichkeit"
+    }
+  }
+  </script>
+  <style>
+    :root {
+      --ivory: #f8f1e2;
+      --parchment: #efe3c8;
+      --gold: #b8903a;
+      --gold-light: #e2c47a;
+      --gold-deep: #8a6420;
+      --wine: #5a1426;
+      --wine-deep: #3a0a17;
+      --powder: #a9c6cc;
+      --powder-deep: #5f8a93;
+      --ink: #2b1d14;
+      --muted: #6e5a48;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 1.15rem;
+      line-height: 1.6;
+      color: var(--ink);
+      background: var(--ivory);
+      background-image:
+        radial-gradient(circle at 20% 10%, rgba(226,196,122,.18), transparent 40%),
+        radial-gradient(circle at 85% 60%, rgba(169,198,204,.22), transparent 45%);
+      overflow-x: hidden;
+    }
+    .wrap { max-width: 1080px; margin: 0 auto; padding: 0 20px; }
+    .sc { font-family: 'Cormorant SC', serif; letter-spacing: .14em; }
+    .script { font-family: 'Pinyon Script', cursive; font-weight: 400; }
+
+    /* Ornament frame */
+    .frame {
+      position: relative;
+      border: 2px solid var(--gold);
+      outline: 1px solid var(--gold);
+      outline-offset: 6px;
+      padding: clamp(28px, 5vw, 56px);
+      background: rgba(255,252,244,.7);
+    }
+    .corner { position: absolute; width: 64px; height: 64px; }
+    .corner.tl { top: -14px; left: -14px; }
+    .corner.tr { top: -14px; right: -14px; transform: scaleX(-1); }
+    .corner.bl { bottom: -14px; left: -14px; transform: scaleY(-1); }
+    .corner.br { bottom: -14px; right: -14px; transform: scale(-1,-1); }
+
+    .divider { display: block; margin: 0 auto; width: min(360px, 80%); height: 28px; }
+
+    /* Hero */
+    header.hero {
+      background: linear-gradient(180deg, var(--wine-deep), var(--wine));
+      color: var(--ivory);
+      padding: 28px 0 90px;
+      position: relative;
+    }
+    header.hero::after {
+      content: ""; position: absolute; left: 0; right: 0; bottom: -1px; height: 48px;
+      background: var(--ivory);
+      -webkit-mask: radial-gradient(circle at 24px 0, transparent 23px, #000 24px) 0 0 / 48px 48px repeat-x;
+              mask: radial-gradient(circle at 24px 0, transparent 23px, #000 24px) 0 0 / 48px 48px repeat-x;
+    }
+    nav { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; }
+    .logo { display: flex; align-items: baseline; gap: 6px; font-family: 'Cormorant SC', serif; font-size: 1.1rem; letter-spacing: .16em; }
+    .logo .amp { font-family: 'Pinyon Script', cursive; font-size: 2rem; color: var(--gold-light); letter-spacing: 0; }
+    .logo big { font-size: 1.5rem; }
+    nav .domain { font-size: .95rem; color: var(--gold-light); font-style: italic; }
+    .hero-grid { display: grid; grid-template-columns: 1.15fr .85fr; gap: 40px; align-items: center; margin-top: 48px; }
+    .hero .kicker { color: var(--gold-light); font-size: .9rem; }
+    .hero h1 { font-weight: 500; font-size: clamp(2.6rem, 7vw, 5rem); line-height: 1; margin: 14px 0 8px; }
+    .hero h1 .script { color: var(--gold-light); font-size: 1.15em; padding: 0 .08em; }
+    .hero .sub { font-style: italic; font-size: clamp(1.2rem, 2.4vw, 1.5rem); color: #f1dfc0; max-width: 34ch; }
+    .hero p.lead { margin-top: 18px; max-width: 46ch; color: #e9d9c4; }
+    .btn {
+      display: inline-block; margin-top: 28px; padding: 14px 30px;
+      font-family: 'Cormorant SC', serif; letter-spacing: .14em; font-size: 1rem;
+      color: var(--wine-deep); background: linear-gradient(180deg, var(--gold-light), var(--gold));
+      border: 1px solid var(--gold-deep); text-decoration: none;
+      box-shadow: 0 0 0 4px rgba(226,196,122,.25);
+      transition: transform .2s, box-shadow .2s;
+    }
+    .btn:hover { transform: translateY(-2px); box-shadow: 0 0 0 6px rgba(226,196,122,.35); }
+    .crest-wrap { display: flex; justify-content: center; }
+    .crest { width: min(320px, 80vw); height: auto; filter: drop-shadow(0 10px 24px rgba(0,0,0,.35)); }
+
+    section { padding: 80px 0; }
+    .sec-head { text-align: center; margin-bottom: 44px; }
+    .sec-head .script { font-size: clamp(2.4rem, 6vw, 3.6rem); color: var(--wine); line-height: 1.1; }
+    .sec-head p { color: var(--muted); font-style: italic; max-width: 56ch; margin: 8px auto 0; }
+
+    /* Profil */
+    .profile-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 26px; }
+    .cartouche {
+      position: relative; padding: 30px 24px 26px; text-align: center;
+      background: var(--parchment);
+      border: 1px solid var(--gold);
+      border-radius: 50% 50% 12px 12px / 60px 60px 12px 12px;
+    }
+    .cartouche svg { width: 54px; height: 54px; margin-bottom: 10px; }
+    .cartouche h3 { font-family: 'Cormorant SC', serif; color: var(--wine); font-size: 1.25rem; letter-spacing: .08em; }
+    .cartouche p { font-size: 1.05rem; color: var(--muted); margin-top: 6px; }
+
+    /* Match demo */
+    .match {
+      background: linear-gradient(180deg, #e7f0f1, #d3e3e6);
+      border-top: 1px solid var(--powder-deep); border-bottom: 1px solid var(--powder-deep);
+    }
+    .match .sec-head .script { color: var(--powder-deep); }
+    .match-card { display: grid; grid-template-columns: 1fr 1fr; gap: 34px; align-items: start; }
+    .suitors { display: grid; gap: 12px; }
+    .suitor {
+      display: flex; align-items: center; gap: 14px; width: 100%;
+      padding: 14px 18px; border: 1px solid var(--gold); background: var(--ivory);
+      font: inherit; text-align: left; cursor: pointer; color: var(--ink);
+      transition: background .2s, transform .2s;
+    }
+    .suitor:hover, .suitor:focus-visible { transform: translateX(4px); outline: none; }
+    .suitor[aria-pressed="true"] { background: var(--wine); color: var(--ivory); }
+    .suitor .ring { flex: none; width: 34px; height: 34px; border-radius: 50%; border: 2px solid var(--gold); display: grid; place-items: center; font-family: 'Cormorant SC', serif; color: var(--gold-deep); background: var(--parchment); }
+    .suitor strong { font-weight: 600; display: block; }
+    .suitor small { font-style: italic; opacity: .8; }
+    .ledger { background: var(--ivory); border: 2px solid var(--gold); padding: 26px; }
+    .ledger h3 { font-family: 'Pinyon Script', cursive; font-weight: 400; font-size: 2.2rem; color: var(--wine); line-height: 1.1; }
+    .ledger .land { font-style: italic; color: var(--muted); margin-bottom: 14px; }
+    .meter { margin: 12px 0; }
+    .meter .lbl { display: flex; justify-content: space-between; font-family: 'Cormorant SC', serif; letter-spacing: .08em; font-size: .95rem; }
+    .meter .bar { height: 10px; background: var(--parchment); border: 1px solid var(--gold); margin-top: 4px; }
+    .meter .bar i { display: block; height: 100%; background: linear-gradient(90deg, var(--gold), var(--wine)); transition: width .6s ease; }
+    .assets { margin-top: 14px; display: flex; flex-wrap: wrap; gap: 8px; }
+    .assets span { font-size: .95rem; padding: 3px 12px; border: 1px solid var(--powder-deep); border-radius: 999px; color: var(--powder-deep); background: #eef5f6; }
+
+    /* Mitgliedschaft */
+    .tiers { display: grid; grid-template-columns: repeat(3, 1fr); gap: 26px; }
+    .tier { border: 1px solid var(--gold); padding: 30px 24px; text-align: center; background: rgba(255,252,244,.8); }
+    .tier.featured { background: var(--wine); color: var(--ivory); border-color: var(--gold-light); transform: translateY(-10px); }
+    .tier h3 { font-family: 'Cormorant SC', serif; letter-spacing: .12em; font-size: 1.2rem; }
+    .tier .price { font-family: 'Pinyon Script', cursive; font-size: 2.6rem; color: var(--gold); margin: 6px 0; }
+    .tier.featured .price { color: var(--gold-light); }
+    .tier ul { list-style: none; margin-top: 10px; }
+    .tier li { padding: 6px 0; border-top: 1px dotted rgba(184,144,58,.5); font-size: 1.05rem; }
+    .tier .note { font-style: italic; font-size: .95rem; margin-top: 12px; opacity: .85; }
+
+    /* CTA / Verdict */
+    .verdict { text-align: center; }
+    .seal { width: 150px; height: 150px; margin: 0 auto 18px; display: block; }
+    .verdict blockquote { font-style: italic; font-size: clamp(1.2rem, 2.6vw, 1.55rem); max-width: 40ch; margin: 0 auto; color: var(--wine-deep); }
+    .verdict cite { display: block; margin-top: 10px; font-style: normal; font-family: 'Cormorant SC', serif; letter-spacing: .1em; color: var(--muted); }
+    .cta-box { margin-top: 50px; }
+    .cta-box .script { font-size: clamp(2.2rem, 5vw, 3rem); color: var(--wine); }
+    .cta-box .btn { color: var(--ivory); background: linear-gradient(180deg, var(--wine), var(--wine-deep)); border-color: var(--gold); }
+    #antrag-msg { margin-top: 16px; font-style: italic; color: var(--powder-deep); min-height: 1.6em; }
+
+    footer { text-align: center; padding: 40px 20px 48px; border-top: 1px solid var(--gold); font-size: 1rem; color: var(--muted); }
+    footer .disclaimer { font-style: italic; font-size: .9rem; margin-bottom: 8px; }
+    footer a { color: var(--wine); }
+
+    @media (max-width: 860px) {
+      .hero-grid, .match-card { grid-template-columns: 1fr; }
+      .crest-wrap { order: -1; }
+      .profile-grid, .tiers { grid-template-columns: 1fr; }
+      .tier.featured { transform: none; }
+    }
+    @media (max-width: 480px) {
+      body { font-size: 1.05rem; }
+      section { padding: 60px 0; }
+      .corner { width: 44px; height: 44px; }
+    }
+  </style>
+</head>
+<body>
+<!-- tmda-back: einheitlicher Zurück-zum-Wiki-Button (via scripts/inject-back-button.js) -->
+<style id="tmda-back-style">
+#tmda-back{position:fixed!important;top:16px;left:16px;z-index:2147483000!important;display:inline-flex;align-items:center;gap:7px;padding:9px 15px 9px 12px;margin:0;font:600 14px/1 ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif!important;color:#fff!important;text-decoration:none!important;background:rgba(22,13,26,.6)!important;border:1px solid rgba(255,255,255,.3)!important;border-radius:999px!important;backdrop-filter:blur(9px) saturate(160%);-webkit-backdrop-filter:blur(9px) saturate(160%);box-shadow:0 6px 22px -8px rgba(0,0,0,.55);transition:background .18s ease,transform .18s ease,border-color .18s ease;}
+#tmda-back:hover{background:rgba(240,147,224,.92)!important;color:#2a0c25!important;border-color:rgba(240,147,224,.6)!important;transform:translateY(-1px);}
+#tmda-back .tb-arrow{font-size:16px;line-height:1;}
+@media print{#tmda-back{display:none!important;}}
+</style>
+<a href="/startup-ideen" id="tmda-back" aria-label="Zurück zum TMDA-Wiki"><span class="tb-arrow" aria-hidden="true">←</span>Wiki</a>
+
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="rocaille" viewBox="0 0 64 64">
+      <path d="M4 60 C4 30 14 10 40 6 C30 14 26 22 28 32 C20 26 12 30 12 40 C12 48 18 52 24 50 C18 46 20 38 26 40 C30 42 30 50 24 56 C18 60 10 62 4 60 Z" fill="#b8903a"/>
+      <path d="M40 6 C48 4 56 6 60 4 C54 10 48 12 42 12" fill="none" stroke="#b8903a" stroke-width="2"/>
+      <path d="M4 60 C2 52 4 46 2 40 M4 60 C12 62 18 60 24 62" fill="none" stroke="#b8903a" stroke-width="2"/>
+      <circle cx="44" cy="12" r="2.5" fill="#b8903a"/>
+    </symbol>
+  </defs>
+</svg>
+
+<header class="hero">
+  <div class="wrap">
+    <nav>
+      <div class="logo"><big>Schloss</big><span class="amp">&amp;</span><big>Schaft</big></div>
+      <span class="domain">schlossundschaft.de</span>
+    </nav>
+    <div class="hero-grid">
+      <div>
+        <div class="kicker sc">Die geschlossene Gesellschaft · gegr. 2026</div>
+        <h1>Schloss<span class="script">&amp;</span>Schaft</h1>
+        <p class="sub">Wo der Adel unter sich bleibt – und trotzdem endlich über den eigenen Stammbaum hinaus findet.</p>
+        <p class="lead">Wappen statt Selfie. Stammbaum statt Bio. Hektar statt Hobbys. Die erste Dating-Plattform, auf der man sich nicht anmeldet, sondern um Aufnahme ersucht.</p>
+        <a class="btn" href="#aufnahme">Um Aufnahme ersuchen</a>
+      </div>
+      <div class="crest-wrap">
+        <!-- Wappen -->
+        <svg class="crest" viewBox="0 0 300 360" role="img" aria-label="Wappen von Schloss &amp; Schaft: Schild mit Schloss und Schlüssel unter einer Krone">
+          <defs>
+            <linearGradient id="g" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#f0d68e"/><stop offset="1" stop-color="#b8903a"/>
+            </linearGradient>
+          </defs>
+          <!-- Rocaille-Ranken -->
+          <path d="M60 120 C10 120 10 200 50 210 C20 230 30 290 80 280" fill="none" stroke="url(#g)" stroke-width="6" stroke-linecap="round"/>
+          <path d="M240 120 C290 120 290 200 250 210 C280 230 270 290 220 280" fill="none" stroke="url(#g)" stroke-width="6" stroke-linecap="round"/>
+          <circle cx="50" cy="210" r="7" fill="url(#g)"/><circle cx="250" cy="210" r="7" fill="url(#g)"/>
+          <path d="M80 280 C100 320 140 330 150 345 C160 330 200 320 220 280" fill="none" stroke="url(#g)" stroke-width="4"/>
+          <!-- Krone -->
+          <path d="M95 78 L105 40 L125 64 L150 28 L175 64 L195 40 L205 78 Z" fill="url(#g)" stroke="#8a6420" stroke-width="2"/>
+          <circle cx="105" cy="38" r="6" fill="#a9c6cc"/><circle cx="150" cy="25" r="7" fill="#a9c6cc"/><circle cx="195" cy="38" r="6" fill="#a9c6cc"/>
+          <rect x="92" y="78" width="116" height="12" fill="#8a6420"/>
+          <!-- Schild -->
+          <path d="M80 100 H220 V200 C220 255 185 285 150 300 C115 285 80 255 80 200 Z" fill="#f8f1e2" stroke="url(#g)" stroke-width="7"/>
+          <path d="M150 100 V300" stroke="#5a1426" stroke-width="0"/>
+          <path d="M80 100 H150 V300 C115 285 80 255 80 200 Z" fill="#5a1426"/>
+          <!-- Schloss (Burg) links -->
+          <g fill="#e2c47a">
+            <rect x="96" y="165" width="40" height="40"/>
+            <rect x="96" y="155" width="8" height="10"/><rect x="112" y="155" width="8" height="10"/><rect x="128" y="155" width="8" height="10"/>
+            <path d="M110 205 V190 a6 6 0 0 1 12 0 V205 Z" fill="#5a1426"/>
+          </g>
+          <!-- Schlüssel rechts -->
+          <g fill="none" stroke="#5a1426" stroke-width="6" stroke-linecap="round">
+            <circle cx="185" cy="150" r="14"/>
+            <path d="M185 164 V235 M185 215 H198 M185 228 H195"/>
+          </g>
+          <!-- Band -->
+          <path d="M60 300 C100 315 200 315 240 300 L232 322 C200 334 100 334 68 322 Z" fill="#a9c6cc" stroke="#5f8a93" stroke-width="2"/>
+          <text x="150" y="322" text-anchor="middle" font-family="Cormorant SC, serif" font-size="15" letter-spacing="2" fill="#2b1d14">NOBLESSE OBLIGE</text>
+        </svg>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main>
+  <!-- Profil -->
+  <section id="profil">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="script">Das Profil</div>
+        <p>Kein Swipen. Man blättert durch Ahnengalerien. Jedes Profil beginnt mit dem Wichtigsten zuerst: dem Wappen.</p>
+      </div>
+      <div class="profile-grid">
+        <div class="cartouche">
+          <svg viewBox="0 0 54 54" aria-hidden="true"><path d="M10 8 H44 V28 C44 40 36 46 27 50 C18 46 10 40 10 28 Z" fill="#5a1426" stroke="#b8903a" stroke-width="3"/><path d="M27 14 L31 24 L27 36 L23 24 Z" fill="#e2c47a"/></svg>
+          <h3>Wappen &amp; Heritage</h3>
+          <p>Ein Klick aufs Profil – und zuerst erscheint das Wappen, eingefärbt nach Herkunft. Darunter: der vollständige Stammbaum.</p>
+        </div>
+        <div class="cartouche">
+          <svg viewBox="0 0 54 54" aria-hidden="true"><path d="M8 40 L18 12 L28 22 L36 8 L46 40 Z" fill="#a9c6cc" stroke="#5f8a93" stroke-width="2"/><circle cx="20" cy="30" r="4" fill="#5a1426"/><circle cx="36" cy="26" r="4" fill="#b8903a"/></svg>
+          <h3>Herrschaftsgebiet</h3>
+          <p>Eine Deutschlandkarte mit Quadratmetern. Hover über einen Kandidaten und sieh, was die Hochzeit dazubringen würde – inklusive Wasserwege.</p>
+        </div>
+        <div class="cartouche">
+          <svg viewBox="0 0 54 54" aria-hidden="true"><circle cx="27" cy="27" r="18" fill="none" stroke="#b8903a" stroke-width="3"/><path d="M27 13 V27 L37 33" stroke="#5a1426" stroke-width="3" fill="none" stroke-linecap="round"/><circle cx="27" cy="27" r="3" fill="#5a1426"/></svg>
+          <h3>Die Scores</h3>
+          <p>Verwandtschafts-Check, Heritage-Score und der berüchtigte Zucht-Score: Passen auch eure Weimaraner und English Pointer zusammen?</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Match demo -->
+  <section class="match" id="vorschau">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="script">Die Partie</div>
+        <p>Wähle einen Kandidaten. Die Plattform rechnet aus, ob sich die Verbindung für beide Häuser lohnt.</p>
+      </div>
+      <div class="match-card">
+        <div class="suitors" role="group" aria-label="Kandidaten">
+          <button class="suitor" aria-pressed="true" data-i="0"><span class="ring">S</span><span><strong>Jonas von Schwan</strong><small>Hamburg bis fast Wilhelmshaven</small></span></button>
+          <button class="suitor" aria-pressed="false" data-i="1"><span class="ring">K</span><span><strong>Otto von Klügelhausen</strong><small>30. Generation · Ausbildung bei DHL</small></span></button>
+          <button class="suitor" aria-pressed="false" data-i="2"><span class="ring">T</span><span><strong>Gwendolina „von“ Texas</strong><small>Herkunft wird genuschelt</small></span></button>
+        </div>
+        <div class="ledger" aria-live="polite">
+          <h3 id="l-name">Jonas von Schwan</h3>
+          <div class="land" id="l-land">+ Wilhelmsburg, Wasserwege, ca. 150 Hektar Elbufer</div>
+          <div class="meter"><div class="lbl"><span>Heritage-Score</span><span id="v-h">92</span></div><div class="bar"><i id="b-h" style="width:92%"></i></div></div>
+          <div class="meter"><div class="lbl"><span>Zucht-Score</span><span id="v-z">78</span></div><div class="bar"><i id="b-z" style="width:78%"></i></div></div>
+          <div class="meter"><div class="lbl"><span>Stammbaum-Abstand</span><span id="v-s">sicher</span></div><div class="bar"><i id="b-s" style="width:85%"></i></div></div>
+          <div class="assets" id="l-assets"><span>2 reinrassige Weimaraner</span><span>Jagdgebiet</span><span>Siegelring-Sammlung</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Mitgliedschaft -->
+  <section id="mitgliedschaft">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="script">Die Aufnahme</div>
+        <p>Die Eltern zahlen – wie bei einem Optionsschein. Fake Lashes, Fotoshootings, das eine oder andere Kleid: Was ist euch die Verbindung wert?</p>
+      </div>
+      <div class="tiers">
+        <div class="tier">
+          <h3>Landadel</h3>
+          <div class="price">173 €</div>
+          <ul><li>Wappen-Profil</li><li>Stammbaum bis 1800</li><li>Herrschaftsgebiet-Karte</li></ul>
+          <p class="note">Für verfallene Schlösser mit Potenzial.</p>
+        </div>
+        <div class="tier featured">
+          <h3>Hochwohlgeboren</h3>
+          <div class="price">1.730 €</div>
+          <ul><li>Alle Scores inkl. Zucht-Score</li><li>Side Assets: Pferde, Hunde, Jagd</li><li>Optionsschein-Dashboard für Eltern</li></ul>
+          <p class="note">Das beliebteste Paket am Küchentisch.</p>
+        </div>
+        <div class="tier">
+          <h3>Durchlaucht</h3>
+          <div class="price">auf Anfrage</div>
+          <ul><li>Persönliche Vorstellung beim Ball</li><li>Kunstsammlungs-Abgleich</li><li>Diskretion in der Bild-Zeitung</li></ul>
+          <p class="note">Nur mit Empfehlung zweier Mitglieder.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Verdict & CTA -->
+  <section class="verdict" id="aufnahme">
+    <div class="wrap">
+      <div class="frame">
+        <svg class="corner tl" aria-hidden="true"><use href="#rocaille"/></svg>
+        <svg class="corner tr" aria-hidden="true"><use href="#rocaille"/></svg>
+        <svg class="corner bl" aria-hidden="true"><use href="#rocaille"/></svg>
+        <svg class="corner br" aria-hidden="true"><use href="#rocaille"/></svg>
+
+        <svg class="seal" viewBox="0 0 150 150" role="img" aria-label="Siegel: 9 von 24 Punkten">
+          <path d="M75 6 L86 18 L102 12 L106 28 L123 30 L120 47 L136 56 L126 70 L136 84 L120 93 L123 110 L106 112 L102 128 L86 122 L75 134 L64 122 L48 128 L44 112 L27 110 L30 93 L14 84 L24 70 L14 56 L30 47 L27 30 L44 28 L48 12 L64 18 Z" fill="#5a1426"/>
+          <circle cx="75" cy="70" r="44" fill="none" stroke="#e2c47a" stroke-width="2" stroke-dasharray="3 4"/>
+          <text x="75" y="82" text-anchor="middle" font-family="Pinyon Script, cursive" font-size="42" fill="#e2c47a">9</text>
+          <text x="75" y="102" text-anchor="middle" font-family="Cormorant SC, serif" font-size="12" letter-spacing="2" fill="#f8f1e2">VON 24</text>
+        </svg>
+
+        <blockquote>
+          „Das eben wäre 'ne schnelle Neun gewesen. Oh, aber gute Neun. Weil das Potenzial, dass man da für diese Leute, die ja auch Kohle haben und dann für so extra Features zahlen würden, ist hoch."
+          <cite>Nisse Ingwersen · TMDA #77</cite>
+        </blockquote>
+
+        <svg class="divider" viewBox="0 0 360 28" aria-hidden="true" style="margin-top:34px">
+          <path d="M10 14 H140 M220 14 H350" stroke="#b8903a" stroke-width="1.5"/>
+          <path d="M140 14 C155 0 165 0 180 14 C195 28 205 28 220 14 C205 0 195 0 180 14 C165 28 155 28 140 14 Z" fill="none" stroke="#b8903a" stroke-width="1.5"/>
+          <circle cx="180" cy="14" r="3" fill="#5a1426"/>
+        </svg>
+
+        <div class="cta-box">
+          <div class="script">Ihr Haus wartet.</div>
+          <p>Die Oma soll den Stammbaum rausrücken. Vielleicht habt ihr irgendwo Adel.</p>
+          <button class="btn" id="antrag" type="button">Aufnahmeantrag siegeln</button>
+          <p id="antrag-msg"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p class="disclaimer">Satire: Schloss &amp; Schaft ist ein rein fiktives Konzept aus dem TMDA-Podcast – keine echte App, keine echte Mitgliedschaft.</p>
+  Fiktives Konzept · TMDA #77 · 9/24 · <a href="/folge/77">zur Folge</a> · <a href="/startup-ideen">alle Startups</a>
+</footer>
+
+<script>
+  (function () {
+    var data = [
+      { name: 'Jonas von Schwan', land: '+ Wilhelmsburg, Wasserwege, ca. 150 Hektar Elbufer', h: 92, z: 78, s: ['sicher', 85], a: ['2 reinrassige Weimaraner', 'Jagdgebiet', 'Siegelring-Sammlung'] },
+      { name: 'Otto von Klügelhausen', land: '+ ein verfallenes Schloss (eigentlich 20 Mio. wert) und viel Torfgebiet', h: 61, z: 88, s: ['prüfen', 55], a: ['Araber im Stall', 'Torfgebiet', 'Potenzial'] },
+      { name: 'Gwendolina „von“ Texas', land: '+ eine Ranch? Unklar. Herkunft wird genuschelt.', h: 12, z: 30, s: ['unbekannt', 20], a: ['13 Mischlingshunde', 'Feuertonne', 'reingesneakt'] }
+    ];
+    var btns = document.querySelectorAll('.suitor');
+    function show(i) {
+      var d = data[i];
+      btns.forEach(function (b) { b.setAttribute('aria-pressed', b.dataset.i == i ? 'true' : 'false'); });
+      document.getElementById('l-name').textContent = d.name;
+      document.getElementById('l-land').textContent = d.land;
+      document.getElementById('v-h').textContent = d.h;
+      document.getElementById('b-h').style.width = d.h + '%';
+      document.getElementById('v-z').textContent = d.z;
+      document.getElementById('b-z').style.width = d.z + '%';
+      document.getElementById('v-s').textContent = d.s[0];
+      document.getElementById('b-s').style.width = d.s[1] + '%';
+      var box = document.getElementById('l-assets');
+      box.innerHTML = '';
+      d.a.forEach(function (t) { var s = document.createElement('span'); s.textContent = t; box.appendChild(s); });
+    }
+    btns.forEach(function (b) { b.addEventListener('click', function () { show(+b.dataset.i); }); });
+    document.getElementById('antrag').addEventListener('click', function () {
+      document.getElementById('antrag-msg').textContent = 'Ihr Antrag wurde gesiegelt und liegt dem Familienrat vor. Bitte halten Sie Wappen und Stammbaum bereit.';
+    });
+  })();
+</script>
+</body>
+</html>
