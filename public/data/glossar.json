@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-22T09:08:45.868Z",
-  "count": 351,
+  "updatedAt": "2026-12-29T07:02:15.432Z",
+  "count": 356,
   "items": [
     {
       "begriff": "1-Prozent-Regel",
@@ -71,6 +71,11 @@
       "begriff": "Aganti",
       "bedeutung": "Nisses Projektmanagement-Tool, das fuer Airbus/ESA bei der Triggerrakete eingesetzt wurde - Name beginnt mit A wegen Listensortierung",
       "folge": 37
+    },
+    {
+      "begriff": "Alles für Erwachsene",
+      "bedeutung": "Fynns Startup aus Folge 79: ein Shop für Babysachen in Erwachsenengröße, von der Wippe bis zum Zahnspangen-Schnuller. Nisse vergibt 5/24.",
+      "folge": 79
     },
     {
       "begriff": "Alpine Divorce",
@@ -508,6 +513,11 @@
       "folge": 69
     },
     {
+      "begriff": "Flotten-Feature",
+      "bedeutung": "Fynns Idee für Autos, die sich auf gleicher Strecke zusammenschließen und gegenseitig ziehen, verbunden über die 'Kontaktstange'.",
+      "folge": 79
+    },
+    {
       "begriff": "Flow the Realty",
       "bedeutung": "Nisses neuer Artistname - rueckwaerts gelesen 'Adolf Hitler'",
       "folge": 34
@@ -616,6 +626,11 @@
       "begriff": "Halbwertszeit",
       "bedeutung": "Zeit, in der sich radioaktive Strahlung auf die Haelfte reduziert. Hier im Kontext von Tschernobyl thematisiert.",
       "folge": 20
+    },
+    {
+      "begriff": "Hall of Fake",
+      "bedeutung": "Bereich in Fynns Plastikblumen-Shop Hello Flowers, für den Influencer eigene Sträuße kreieren und an den Verkäufen beteiligt werden.",
+      "folge": 79
     },
     {
       "begriff": "Hammergotchi / Mama-Goci",
@@ -888,6 +903,11 @@
       "folge": 1
     },
     {
+      "begriff": "Kontaktstange (KS)",
+      "bedeutung": "Ausfahrbare Stange, mit der Autos im Flotten-Feature aneinander andocken. Nisse fühlt sich an die Blinkerhand erinnert.",
+      "folge": 79
+    },
+    {
       "begriff": "Krabben im heißen Topf",
       "bedeutung": "Metapher für Menschen (oder Gruppen), die sich gegenseitig beim Aufstieg behindern — sobald einer oben rauskommt, ziehen die anderen ihn wieder rein. Im Podcast entstanden daraus Fantasien über Krabben-Kettenhemden und Krabbenkriege mit Pf…",
       "folge": 58
@@ -911,6 +931,11 @@
       "begriff": "Kuriose Ablenkung",
       "bedeutung": "Nisses Deeskalations-Technik: in bedrohlichen Situationen plötzlich über etwas völlig Unerwartetes reden (z.B. 'Spielst du Sims?')",
       "folge": 7
+    },
+    {
+      "begriff": "Kurzer Dienstweg",
+      "bedeutung": "In Folge 79: die Vorsorgeuntersuchung beim Urologen aus dem eigenen Freundeskreis. Nisse nimmt lieber den langen.",
+      "folge": 79
     },
     {
       "begriff": "Lanet 18",

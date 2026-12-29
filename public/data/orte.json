@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-22T09:08:45.868Z",
-  "count": 449,
+  "updatedAt": "2026-12-29T07:02:15.432Z",
+  "count": 456,
   "items": [
     {
       "ort": "Berlin",
@@ -31,7 +31,8 @@
         44,
         45,
         46,
-        47
+        47,
+        79
       ]
     },
     {
@@ -59,7 +60,8 @@
         40,
         41,
         42,
-        43
+        43,
+        79
       ]
     },
     {
@@ -2781,6 +2783,48 @@
       "ort": "Nordkorea",
       "folgen": [
         78
+      ]
+    },
+    {
+      "ort": "Kliemannsland",
+      "folgen": [
+        79
+      ]
+    },
+    {
+      "ort": "Nürnberg",
+      "folgen": [
+        79
+      ]
+    },
+    {
+      "ort": "München",
+      "folgen": [
+        79
+      ]
+    },
+    {
+      "ort": "Bremen",
+      "folgen": [
+        79
+      ]
+    },
+    {
+      "ort": "Portugal",
+      "folgen": [
+        79
+      ]
+    },
+    {
+      "ort": "Detroit",
+      "folgen": [
+        79
+      ]
+    },
+    {
+      "ort": "Russland",
+      "folgen": [
+        79
       ]
     }
   ]

@@ -2,6 +2,14 @@
   "note": "Mapping zwischen Startup-Ideen und ihren eigenen One-Pager-Seiten. Frontend matcht via 'folge' UND 'ideeMatch' (Substring im idee-Feld).",
   "items": [
     {
+      "folge": 79,
+      "ideeMatch": "Alles für Erwachsene",
+      "slug": "alles-fuer-erwachsene",
+      "domain": "allesfuererwachsene.de",
+      "tagline": "Babywippe, Zahnspangen-Schnuller und Bobbycar in groß: Ein Produkt ist nicht unsere Welt, die Welt ist unser Produkt.",
+      "punkte": 5
+    },
+    {
       "folge": 78,
       "ideeMatch": "Mentolsperre",
       "slug": "mentolsperre",
@@ -586,6 +594,6 @@
       "punkte": null
     }
   ],
-  "count": 73,
-  "updatedAt": "2026-12-22T09:08:59.042Z"
+  "count": 74,
+  "updatedAt": "2026-12-29T07:03:33.000Z"
 }

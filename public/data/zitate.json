@@ -1,7 +1,42 @@
 {
-  "updatedAt": "2026-12-22T09:08:45.868Z",
-  "count": 343,
+  "updatedAt": "2026-12-29T07:02:15.432Z",
+  "count": 350,
   "items": [
+    {
+      "folge": 79,
+      "text": "Ein Produkt ist nicht meine Welt, ich brauche eine Welt. Das ist mein Produkt.",
+      "kontext": "Fynn beim Pitch von 'Alles für Erwachsene', ca. Minute 45"
+    },
+    {
+      "folge": 79,
+      "text": "Und wann gibst du mir die Punktzahl? — Ach so, die fünf kannst du jetzt haben. Okay, und weiter geht's.",
+      "kontext": "Nisse vergibt 5/24 fast nebenbei, ca. Minute 60"
+    },
+    {
+      "folge": 79,
+      "text": "Bobbycar in groß, stark motorisiert. — Also einfach ein Auto.",
+      "kontext": "Nisse entzaubert Fynns Sortiment, ca. Minute 49"
+    },
+    {
+      "folge": 79,
+      "text": "Eine Vollnarkose, die kann ich empfehlen. Wenn Sie da noch mal Zeit für haben, würde ich eine mitnehmen.",
+      "kontext": "Fynn im Video nach dem Aufwachen, ca. Minute 31"
+    },
+    {
+      "folge": 79,
+      "text": "Ich halt drauf, wenn's drauf ankommt.",
+      "kontext": "Fynn über sein Aufwach-Video nach der Narkose, ca. Minute 28"
+    },
+    {
+      "folge": 79,
+      "text": "Wie kann man weniger Weihnachtsstimmung in eine Stunde Podcast-Folge packen?",
+      "kontext": "Fazit am Ende der Folge zwischen den Jahren, ca. Minute 75"
+    },
+    {
+      "folge": 79,
+      "text": "Alle Pause. Wir ziehen durch.",
+      "kontext": "Über andere Podcasts, die Weihnachtspause machen, ca. Minute 76"
+    },
     {
       "folge": 78,
       "text": "Okay, das ist alles Murx. Ich gebe mir zwei Punkte. Ich gebe drei. Weißt du warum? Weil ich gut fand, dass du selber in der Selbstreflektion gemerkt hast, dass es nicht geil ist. Das nennt man Wachstum.",

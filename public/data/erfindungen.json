@@ -1,7 +1,37 @@
 {
-  "updatedAt": "2026-12-22T09:08:45.868Z",
-  "count": 141,
+  "updatedAt": "2026-12-29T07:02:15.432Z",
+  "count": 147,
   "items": [
+    {
+      "folge": 79,
+      "name": "Flotten-Feature mit Kontaktstange",
+      "beschreibung": "Autos mit gleicher Strecke verbinden sich wie Zugvögel: Eine ausfahrbare 'Kontaktstange' (KS) dockt am Hintermann an und zieht ihn mit, um Windschatten und Schwung zu nutzen."
+    },
+    {
+      "folge": 79,
+      "name": "KI-Eckengucker",
+      "beschreibung": "Kamerablick um die Ecke, bei dem KI die nicht sichtbaren Bereiche zu einer bunten Welt ergänzt. Laut Fynn kam Tesla zwei Wochen später mit etwas Ähnlichem."
+    },
+    {
+      "folge": 79,
+      "name": "Promi-Fotobombing per Flightradar",
+      "beschreibung": "Selfies aus Nisses Garten mit einem winzigen Privatjet am Himmel, Pfeil und Flightradar-Screenshot als Beweis, welcher Promi gerade drinsitzt."
+    },
+    {
+      "folge": 79,
+      "name": "All-in-one-Vollnarkose",
+      "beschreibung": "Einmal wegschießen lassen und mit gemachten Zähnen, Pediküre, Rasur, Maßanzug und eingesetzten Kontaktlinsen wieder aufwachen."
+    },
+    {
+      "folge": 79,
+      "name": "Smash-Burger-Schnuller",
+      "beschreibung": "Fütterschnuller mit Löchern für Erwachsene, gefüllt mit Oreo-Milchshake oder Smash Burger. Trainiert nebenbei die Jawline."
+    },
+    {
+      "folge": 79,
+      "name": "Dampfende Mikrofone",
+      "beschreibung": "Haze in den Mikrofonen für den Live-Auftritt, damit es aussieht, als würden Fynn und Nisse heiß laufen."
+    },
     {
       "folge": 78,
       "name": null,
