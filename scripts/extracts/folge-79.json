@@ -1,0 +1,155 @@
+{
+  "folge": 79,
+  "titel": "Merkel und Bonnie Blue bei der Darmspiegelung",
+  "laufzeit": "1:17:26",
+  "datum": "2026-12-29",
+  "themen": [
+    "Fakt der Woche: Ein Schachroboter bricht 2022 in Russland einem siebenjährigen Jungen den Finger",
+    "Flotten-Feature: Autos docken per 'Kontaktstange' aneinander an und nutzen Windschatten und Schwung",
+    "Fernfahrer-Geschichte: Tempomat an, halb schlafen und sich gegenseitig wachhupen",
+    "Fynns Verdacht: Tesla bringt zwei Wochen nach seiner Idee eine KI-ergänzte Fahrzeugansicht von oben — hört da jemand mit?",
+    "Besuch eines Social-Media-Stars im Kliemannsland: eine Woche Auszeit, verlorener Buggy-Schlüssel",
+    "Diskussion über Selbstjustiz-Content: Meldung bei Behörden statt Bloßstellung für Klicks",
+    "Musk-Doku, die auf keinem Streamer zu finden ist",
+    "Nisse wohnt nahe BER und sieht Privatjets — Idee: Fotobombing mit Promi-Fliegern",
+    "Drohnenabwehr im Garten mit Netzen, EMP-Kanone und Zwille",
+    "Jahrescharts 2026: James Blake, Beef, Mobland, Dune und die Tigersäge als Werkzeug des Jahres",
+    "Fynns Magenspiegelung und die Vollnarkose als Highlight des Jahres",
+    "All-in-one-Vollnarkose: Zahnarzt, Maniküre, Maßanzug und Kontaktlinsen in einem Rutsch",
+    "Der Popel-Vorfall: Arzt mit Nasenproblem kurz vor der Narkose",
+    "Darf der Urologe zum Freundeskreis gehören? Merkel-und-Bonnie-Blue-Vergleich",
+    "Finger weg: Warum ein fehlender Finger okay ist, wenn die Story stimmt",
+    "NBA-Sammelkarte von Mark Jackson, auf der die Menendez-Brüder im Publikum sitzen",
+    "Startup-Idee: Alles für Erwachsene — Babysachen in groß (5/24)",
+    "Plastikblumen-Shitstorm: Reactions auf Hello Flowers und warum die Blumen echt (aus Plastik) sind",
+    "Film 'Obsession' und Milli Vanilli: Darf man nach dem Erfolg nachverhandeln?",
+    "RF (Random Fakten): unglaubliche Zufälle mit Baby, König und Gewehrkugel",
+    "Fynn beim Fuck-up-Panel der Future of Festivals und die Verwechslung mit 'Hai in den Mai'",
+    "Jahresabschluss: TMDA macht keine Pause, Nisse renoviert sein Studio mit Hello-Flowers-Blumen"
+  ],
+  "kurzbeschreibung": "Die letzte Folge des Jahres 2026 startet mit einem Schachroboter, der einem Jungen den Finger bricht, und mit Fynns 'Flotten-Feature' für aneinander andockende Autos. Danach geht es um einen Kliemannsland-Besucher mit fragwürdigem Selbstjustiz-Content, Privatjets über Nisses Garten und die Jahrescharts samt Tigersäge. Fynn erzählt von seiner Magenspiegelung, der besten Vollnarkose seines Lebens und einem Arzt mit Popel an der Nase. Seine Startup-Idee ist 'Alles für Erwachsene': eine ganze Welt aus Babywippe, Zahnspangen-Schnuller, Bobbycar und Malbüchern in groß. Nisse findet, das meiste gibt es längst, und vergibt 5 Punkte. Zum Schluss: der Plastikblumen-Shitstorm, die Frage nach fairer Nachbeteiligung beim Film 'Obsession', drei kaum glaubliche Zufalls-Fakten und Neujahrsgrüße ohne jede Weihnachtsstimmung.",
+  "startup_idee": {
+    "idee": "Alles für Erwachsene — Babysachen in groß",
+    "beschreibung": "Ein Shop (allesfuererwachsene.de), der alles, was man seit der Kindheit verloren hat, in Erwachsenengröße verkauft: Babywippe zum Einpennen, die an einem 'zuppelt', Fontanellen-Massage und Kopfrotation, Invisalign-Schnuller mit Zahnspange, stark motorisiertes Bobbycar, Malbücher mit Kriegsmotiven oder Steuererklärung. Im Gespräch kommen ein fahrendes Bett auf Saugroboter-Basis und ein Schnuller mit Oreo-Milchshake oder Smash Burger dazu. Den Anstoß zur Wippe gab Fabian Spielberger (MyDealz).",
+    "begruendung": "Nisse: 'Es ist nicht meine Lieblingsidee, sagen wir mal so.' Vieles gebe es schon (Quad, Super Soaker, Onesie, Hollywoodschaukel), die Kriegs-Malbücher holen ihn gar nicht ab. Den Essens-Schnuller und das fahrende Bett mag er.",
+    "punkte": 5,
+    "max_punkte": 24
+  },
+  "kalles_corner": null,
+  "geruecht_der_woche": null,
+  "erfindungen": [
+    {
+      "name": "Flotten-Feature mit Kontaktstange",
+      "beschreibung": "Autos mit gleicher Strecke verbinden sich wie Zugvögel: Eine ausfahrbare 'Kontaktstange' (KS) dockt am Hintermann an und zieht ihn mit, um Windschatten und Schwung zu nutzen."
+    },
+    {
+      "name": "KI-Eckengucker",
+      "beschreibung": "Kamerablick um die Ecke, bei dem KI die nicht sichtbaren Bereiche zu einer bunten Welt ergänzt. Laut Fynn kam Tesla zwei Wochen später mit etwas Ähnlichem."
+    },
+    {
+      "name": "Promi-Fotobombing per Flightradar",
+      "beschreibung": "Selfies aus Nisses Garten mit einem winzigen Privatjet am Himmel, Pfeil und Flightradar-Screenshot als Beweis, welcher Promi gerade drinsitzt."
+    },
+    {
+      "name": "All-in-one-Vollnarkose",
+      "beschreibung": "Einmal wegschießen lassen und mit gemachten Zähnen, Pediküre, Rasur, Maßanzug und eingesetzten Kontaktlinsen wieder aufwachen."
+    },
+    {
+      "name": "Smash-Burger-Schnuller",
+      "beschreibung": "Fütterschnuller mit Löchern für Erwachsene, gefüllt mit Oreo-Milchshake oder Smash Burger. Trainiert nebenbei die Jawline."
+    },
+    {
+      "name": "Dampfende Mikrofone",
+      "beschreibung": "Haze in den Mikrofonen für den Live-Auftritt, damit es aussieht, als würden Fynn und Nisse heiß laufen."
+    }
+  ],
+  "zitate": [
+    {
+      "text": "Ein Produkt ist nicht meine Welt, ich brauche eine Welt. Das ist mein Produkt.",
+      "kontext": "Fynn beim Pitch von 'Alles für Erwachsene', ca. Minute 45"
+    },
+    {
+      "text": "Und wann gibst du mir die Punktzahl? — Ach so, die fünf kannst du jetzt haben. Okay, und weiter geht's.",
+      "kontext": "Nisse vergibt 5/24 fast nebenbei, ca. Minute 60"
+    },
+    {
+      "text": "Bobbycar in groß, stark motorisiert. — Also einfach ein Auto.",
+      "kontext": "Nisse entzaubert Fynns Sortiment, ca. Minute 49"
+    },
+    {
+      "text": "Eine Vollnarkose, die kann ich empfehlen. Wenn Sie da noch mal Zeit für haben, würde ich eine mitnehmen.",
+      "kontext": "Fynn im Video nach dem Aufwachen, ca. Minute 31"
+    },
+    {
+      "text": "Ich halt drauf, wenn's drauf ankommt.",
+      "kontext": "Fynn über sein Aufwach-Video nach der Narkose, ca. Minute 28"
+    },
+    {
+      "text": "Wie kann man weniger Weihnachtsstimmung in eine Stunde Podcast-Folge packen?",
+      "kontext": "Fazit am Ende der Folge zwischen den Jahren, ca. Minute 75"
+    },
+    {
+      "text": "Alle Pause. Wir ziehen durch.",
+      "kontext": "Über andere Podcasts, die Weihnachtspause machen, ca. Minute 76"
+    }
+  ],
+  "fun_facts": [
+    "2022 brach ein Schachroboter in Russland einem siebenjährigen Jungen den Finger, weil der seinen Zug zu schnell machte.",
+    "Eine NBA-Sammelkarte von Mark Jackson war lange nichts wert, bis jemandem auffiel, dass im Publikum die Menendez-Brüder sitzen, die ihre Eltern umgebracht haben.",
+    "In 'Beate' stecken laut Fynn E und A als 6 und 9 — und die Filiale, die er in Nürnberg sah, hatte Hausnummer 69.",
+    "In Detroit soll 1937 ein Baby aus dem vierten Stock auf den Straßenkehrer Joseph Figlock gefallen sein — und ein Jahr später noch einmal. Beide Male überlebte es.",
+    "König Umberto I. von Italien soll einen Wirt getroffen haben, der ihm glich, am selben Tag geboren war und kurz vor ihm erschossen wurde.",
+    "Henry Ziegland soll 1913 von einer Kugel getötet worden sein, die ihn 1893 nur gestreift hatte und beim Sprengen eines Baumes wieder herausflog. Urteil in der Folge: 'So ein Bullshit!'",
+    "Der Horrorfilm 'Obsession' soll laut Folge rund 700.000 Dollar gekostet und ein Vielfaches davon eingespielt haben.",
+    "Fynns Werkzeug des Jahres ist erneut die Tigersäge."
+  ],
+  "gaeste_erwaehnte": [
+    "Fabian Spielberger",
+    "Philipp Glöckler",
+    "Elon Musk",
+    "Samy Deluxe",
+    "Tommi Schmitt",
+    "James Blake",
+    "KitschKrieg",
+    "Rezo",
+    "Visa Vie",
+    "Angela Merkel",
+    "Bonnie Blue",
+    "Mark Jackson",
+    "Milli Vanilli",
+    "Frank Farian"
+  ],
+  "orte": [
+    "Kliemannsland",
+    "Berlin",
+    "Hamburg",
+    "Nürnberg",
+    "München",
+    "Bremen",
+    "Portugal",
+    "Detroit",
+    "Russland"
+  ],
+  "glossar": [
+    {
+      "begriff": "Alles für Erwachsene",
+      "bedeutung": "Fynns Startup aus Folge 79: ein Shop für Babysachen in Erwachsenengröße, von der Wippe bis zum Zahnspangen-Schnuller. Nisse vergibt 5/24."
+    },
+    {
+      "begriff": "Flotten-Feature",
+      "bedeutung": "Fynns Idee für Autos, die sich auf gleicher Strecke zusammenschließen und gegenseitig ziehen, verbunden über die 'Kontaktstange'."
+    },
+    {
+      "begriff": "Kontaktstange (KS)",
+      "bedeutung": "Ausfahrbare Stange, mit der Autos im Flotten-Feature aneinander andocken. Nisse fühlt sich an die Blinkerhand erinnert."
+    },
+    {
+      "begriff": "Hall of Fake",
+      "bedeutung": "Bereich in Fynns Plastikblumen-Shop Hello Flowers, für den Influencer eigene Sträuße kreieren und an den Verkäufen beteiligt werden."
+    },
+    {
+      "begriff": "Kurzer Dienstweg",
+      "bedeutung": "In Folge 79: die Vorsorgeuntersuchung beim Urologen aus dem eigenen Freundeskreis. Nisse nimmt lieber den langen."
+    }
+  ]
+}

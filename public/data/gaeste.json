@@ -1,7 +1,32 @@
 {
-  "updatedAt": "2026-12-22T09:08:45.868Z",
-  "count": 1284,
+  "updatedAt": "2026-12-29T07:02:15.432Z",
+  "count": 1292,
   "items": [
+    {
+      "name": "Elon Musk",
+      "folgen": [
+        7,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        22,
+        25,
+        33,
+        34,
+        35,
+        42,
+        43,
+        47,
+        50,
+        51,
+        53,
+        55,
+        79
+      ]
+    },
     {
       "name": "Donald Trump",
       "folgen": [
@@ -49,30 +74,6 @@
         49,
         52,
         53
-      ]
-    },
-    {
-      "name": "Elon Musk",
-      "folgen": [
-        7,
-        13,
-        14,
-        15,
-        16,
-        17,
-        18,
-        22,
-        25,
-        33,
-        34,
-        35,
-        42,
-        43,
-        47,
-        50,
-        51,
-        53,
-        55
       ]
     },
     {
@@ -308,6 +309,18 @@
       ]
     },
     {
+      "name": "Angela Merkel",
+      "folgen": [
+        12,
+        21,
+        31,
+        47,
+        51,
+        54,
+        79
+      ]
+    },
+    {
       "name": "Peter Thiel",
       "folgen": [
         13,
@@ -428,17 +441,6 @@
         42,
         43,
         46
-      ]
-    },
-    {
-      "name": "Angela Merkel",
-      "folgen": [
-        12,
-        21,
-        31,
-        47,
-        51,
-        54
       ]
     },
     {
@@ -1465,6 +1467,13 @@
       ]
     },
     {
+      "name": "Visa Vie",
+      "folgen": [
+        17,
+        79
+      ]
+    },
+    {
       "name": "Juju",
       "folgen": [
         18,
@@ -1490,6 +1499,13 @@
       "folgen": [
         19,
         36
+      ]
+    },
+    {
+      "name": "Tommi Schmitt",
+      "folgen": [
+        19,
+        79
       ]
     },
     {
@@ -1644,6 +1660,13 @@
       "folgen": [
         24,
         33
+      ]
+    },
+    {
+      "name": "James Blake",
+      "folgen": [
+        24,
+        79
       ]
     },
     {
@@ -1980,6 +2003,13 @@
       "folgen": [
         49,
         65
+      ]
+    },
+    {
+      "name": "Samy Deluxe",
+      "folgen": [
+        49,
+        79
       ]
     },
     {
@@ -3160,12 +3190,6 @@
       ]
     },
     {
-      "name": "Visa Vie",
-      "folgen": [
-        17
-      ]
-    },
-    {
       "name": "Marvin Heemeyer (Killdozer)",
       "folgen": [
         18
@@ -3305,12 +3329,6 @@
     },
     {
       "name": "Ina Mueller",
-      "folgen": [
-        19
-      ]
-    },
-    {
-      "name": "Tommi Schmitt",
       "folgen": [
         19
       ]
@@ -3767,12 +3785,6 @@
     },
     {
       "name": "Thomas Schaaf",
-      "folgen": [
-        24
-      ]
-    },
-    {
-      "name": "James Blake",
       "folgen": [
         24
       ]
@@ -6340,12 +6352,6 @@
       ]
     },
     {
-      "name": "Samy Deluxe",
-      "folgen": [
-        49
-      ]
-    },
-    {
       "name": "Manuellsen",
       "folgen": [
         49
@@ -8293,6 +8299,54 @@
       "name": "Fabian (Grundschulfreund, der ein UFO gesehen hat)",
       "folgen": [
         78
+      ]
+    },
+    {
+      "name": "Fabian Spielberger",
+      "folgen": [
+        79
+      ]
+    },
+    {
+      "name": "Philipp Glöckler",
+      "folgen": [
+        79
+      ]
+    },
+    {
+      "name": "KitschKrieg",
+      "folgen": [
+        79
+      ]
+    },
+    {
+      "name": "Rezo",
+      "folgen": [
+        79
+      ]
+    },
+    {
+      "name": "Bonnie Blue",
+      "folgen": [
+        79
+      ]
+    },
+    {
+      "name": "Mark Jackson",
+      "folgen": [
+        79
+      ]
+    },
+    {
+      "name": "Milli Vanilli",
+      "folgen": [
+        79
+      ]
+    },
+    {
+      "name": "Frank Farian",
+      "folgen": [
+        79
       ]
     }
   ]

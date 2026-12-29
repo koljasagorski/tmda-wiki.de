@@ -19,11 +19,15 @@ Jede Startup-Idee der Woche aus dem TMDA Podcast bekommt eine eigene **One-Pager
 4. **SEO**: title 50-65 Zeichen, description 140-160, OG-Image
 5. **Linken**: `/startup-ideen` Übersicht erkennt slug-Match automatisch → Link erscheint
 
-## Status — 76/76 LIVE ✅ (Folge 66: kein Startup)
+## Status — 77/77 LIVE ✅ (Folge 66: kein Startup)
 
 **Jede** Startup-Idee aus den Folgen 1-70 hat jetzt eine eigene Page — auch die Spaß-/Low-Score- und ungewerteten Ideen. Jede mit komplett individuellem Design-Stil (kein Stil doppelt). Alle Pages haben oben links einen einheitlichen „← Wiki"-Zurück-Button (injiziert via `scripts/inject-back-button.js`, idempotent).
 
 **Folge 66** („Was macht Xaviers Bentley auf dem Schuldach?!", 2026-09-29, 0:39:10): kein Startup in dieser Folge. Erste Video-Podcast-Folge, thematisch Cancel Culture / Schulgeschichten / Xavier Naidoo. Extrakt und Transkript vorhanden, keine Startup-Page nötig.
+
+### 5/24 (Folge 79)
+
+- [x] **Alles für Erwachsene** · Folge 79 · 5/24 · Pappbilderbuch / Scherenschnitt-Collage (Londrina Solid + Andika, Himmelblau #a9d8f0, Tomatenrot #e23d28, Sonnengelb #ffc629, Wiesengrün #1f8a57, Ultramarin #1f4fbf, Nachtblau #14265c; animierte SVG-Wippe mit kleiner Wippe in der großen, sechs Buchseiten im Fibel-Ton mit Pappkanten, interaktive Steuererklärung zum Ausmalen, 5 von 24 Papiersternen)
 
 ### 3/24 (Folge 78)
 
